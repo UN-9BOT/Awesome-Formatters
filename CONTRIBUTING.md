@@ -8,7 +8,8 @@ Thanks for considering contributing! 🎉
 2. **Create a branch** for your change:  
    `git checkout -b add-formatter-<tool-name>`
 3. **Edit `README.md`**:
-   - Find the correct section (Programming Languages / Config & Infra / Web & Markup / Shell & Scripting).
+   - Find the correct section (Programming Languages / Config & Infra / Web & Markup).
+   - For shell-related tools, use the `Bash` subsection under Programming Languages.
    - Add your formatter under the proper language or file format.
    - Keep alphabetical order inside each subsection.
    - Use the following format

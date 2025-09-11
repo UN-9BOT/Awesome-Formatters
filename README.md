@@ -16,6 +16,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [C++](#c-1)
   - [Rust](#rust)
   - [Go](#go)
+  - [Bash](#bash)
 - [Config & Infra Formats](#config--infra-formats)
   - [KDL](#kdl)
   - [YAML](#yaml)
@@ -29,7 +30,6 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [JS](#js)
   - [JSON](#json)
   - [Markdown](#markdown)
-- [Shell & Scripting](#shell--scripting)
 - [Editors & Universal Tools](#editors--universal-tools)
 - [Resources](#resources)
 
@@ -65,6 +65,11 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Go
 
 - [**gofmt**](https://pkg.go.dev/cmd/gofmt) – Built-in Go formatter.
+
+### Bash
+
+- [**shfmt**](https://github.com/mvdan/sh) – POSIX/Bash/mksh shell script formatter.
+- [**beautysh**](https://github.com/lovesegfault/beautysh) – Python-based bash beautifier.
 
 ---
 
@@ -122,15 +127,6 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap) – Opinionated Markdown formatting.
 - [**mdformat**](https://mdformat.readthedocs.io/) – Python-based pluggable Markdown formatter.
-
----
-
-## Shell & Scripting
-
-- [**shfmt**](https://github.com/mvdan/sh) – POSIX/Bash/mksh shell script formatter.
-- [**beautysh**](https://github.com/lovesegfault/beautysh) – Python-based bash beautifier.
-
----
 
 ## Editors & Universal Tools
 
