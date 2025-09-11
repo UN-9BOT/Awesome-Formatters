@@ -38,9 +38,11 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [GDScript](#gdscript)
   - [Gleam](#gleam)
   - [Gluon](#gluon)
+  - [GLSL](#glsl)
   - [Grain](#grain)
   - [Groovy](#groovy)
   - [Haskell](#haskell)
+  - [Matlab](#matlab)
   - [Imba](#imba)
   - [Inko](#inko)
   - [Janet](#janet)
@@ -55,10 +57,16 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Nushell](#nushell)
   - [OCaml](#ocaml)
   - [Odin](#odin)
+  - [Objective-C](#objective-c)
+  - [Objective-C++](#objective-c-1)
+  - [OpenSCAD](#openscad)
+  - [Pawn](#pawn)
   - [Perl](#perl)
   - [PHP](#php)
+  - [PowerShell](#powershell)
   - [Prolog](#prolog)
   - [PureScript](#purescript)
+  - [Reason](#reason)
   - [R](#r)
   - [ReScript](#rescript)
   - [Roc](#roc)
@@ -70,12 +78,15 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Swift](#swift)
   - [TypeSpec](#typespec)
   - [Typst](#typst)
+  - [VALA](#vala)
   - [V](#v)
   - [VHDL](#vhdl)
   - [Verilog](#verilog)
+  - [Zsh](#zsh)
   - [Zig](#zig)
 - [Config & Infra Formats](#config--infra-formats)
   - [KDL](#kdl)
+  - [SBT](#sbt)
   - [YAML](#yaml)
   - [TOML](#toml)
   - [Dockerfile](#dockerfile)
@@ -115,10 +126,13 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Tree-sitter Queries](#tree-sitter-queries)
   - [Ziggy](#ziggy)
 - [Web & Markup](#web--markup)
+  - [Astro](#astro)
   - [HTML](#html)
   - [CSS](#css)
+  - [Less](#less)
   - [JS / TS](#js--ts)
   - [JSON](#json)
+  - [CSV](#csv)
   - [GraphQL](#graphql)
   - [Ember/Handlebars](#emberhandlebars)
   - [Markdown](#markdown)
@@ -127,13 +141,17 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [ERB](#erb)
   - [Pug](#pug)
   - [HTTP](#http)
+  - [Prisma](#prisma)
+  - [Svelte](#svelte)
   - [LaTeX](#latex)
   - [LilyPond](#lilypond)
   - [QML](#qml)
   - [reStructuredText](#restructuredtext)
   - [templ](#templ)
   - [Text](#text)
+  - [Vue](#vue)
   - [Twig](#twig)
+  - [XHTML](#xhtml)
   - [XML](#xml)
 - [Editors & Universal Tools](#editors--universal-tools)
 - [Resources](#resources)
@@ -214,6 +232,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Assembly
 
 - [**asmfmt**](https://github.com/klauspost/asmfmt)
+
+### GLSL
+
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
 
 ### BrighterScript
 
@@ -315,6 +337,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**ormolu**](https://hackage.haskell.org/package/ormolu)
 - [**stylish-haskell**](https://github.com/haskell/stylish-haskell)
 
+### Matlab
+
+- [**matlab-formatter-vscode**](https://github.com/affenwiesel/matlab-formatter-vscode)
+
 ### Imba
 
 - [**imba_fmt**](https://imba.io/)
@@ -376,6 +402,26 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**odinfmt**](https://github.com/DanielGavin/ols)
 
+### Objective-C
+
+- [**astyle**](https://astyle.sourceforge.net/astyle.html)
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
+
+### Objective-C++
+
+- [**astyle**](https://astyle.sourceforge.net/astyle.html)
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
+
+### OpenSCAD
+
+- [**openscad-format**](https://github.com/Maxattax97/openscad-format)
+
+### Pawn
+
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
+
 ### Perl
 
 - [**perlimports**](https://github.com/perl-ide/App-perlimports)
@@ -401,6 +447,15 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**purs-tidy**](https://github.com/natefaubion/purescript-tidy)
 
+### PowerShell
+
+- [**PowerShell-Beautifier**](https://github.com/DTW-DanWard/PowerShell-Beautifier)
+- [**PSScriptAnalyzer**](https://github.com/PowerShell/PSScriptAnalyzer)
+
+### Reason
+
+- [**refmt**](https://reasonml.github.io/docs/en/refmt)
+
 ### R
 
 - [**air**](https://github.com/posit-dev/air)
@@ -408,7 +463,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### ReScript
 
-- [**rescript-format**](https://rescript-lang.org/)
+- [**rescript format**](https://rescript-lang.org/)
 
 ### Roc
 
@@ -458,11 +513,16 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Typst
 
 - [**prettypst**](https://github.com/antonWetzel/prettypst)
+- [**typstfmt**](https://github.com/astrale-sharp/typstfmt)
 - [**typstyle**](https://github.com/Enter-tainer/typstyle)
 
 ### V
 
 - [**v**](https://vlang.io)
+
+### VALA
+
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
 ### VHDL
 
@@ -475,10 +535,19 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Zig
 
 - [**zigfmt**](https://github.com/ziglang/zig)
+- [**zigformat**](https://github.com/Himujjal/zigformat)
+
+### Zsh
+
+- [**shfmt**](https://github.com/mvdan/sh)
 
 ---
 
 ## Config & Infra Formats
+
+### SBT
+
+- [**scalafmt**](https://github.com/scalameta/scalafmt)
 
 ### Caddyfile
 
@@ -650,6 +719,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ## Web & Markup
 
+### Astro
+
+- [**Prettier Astro**](https://github.com/withastro/prettier-plugin-astro/)
+
 ### HTML
 
 - [**djlint**](https://github.com/Riverside-Healthcare/djLint)
@@ -669,6 +742,13 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**Prettier**](https://prettier.io/)
 - [**prettier-plugin-tailwindcss**](https://github.com/tailwindlabs/prettier-plugin-tailwindcss)
 - [**rustywind**](https://github.com/avencera/rustywind)
+- [**stylelint**](https://github.com/stylelint/stylelint)
+
+### Less
+
+- [**csscomb**](https://github.com/csscomb/csscomb.js)
+- [**Prettier**](https://prettier.io/)
+- [**prettierd**](https://github.com/fsouza/prettierd)
 - [**stylelint**](https://github.com/stylelint/stylelint)
 
 ### JS / TS
@@ -693,6 +773,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**jq**](https://jqlang.github.io/jq/)
 - [**Prettier**](https://prettier.io/)
 - [**yq**](https://github.com/mikefarah/yq)
+
+### CSV
+
+- [**prettydiff**](https://github.com/prettydiff/prettydiff)
 
 ### GraphQL
 
@@ -741,6 +825,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**kulala-fmt**](https://github.com/mistweaverco/kulala-fmt)
 
+### Prisma
+
+- [**Prettier Prisma**](https://github.com/umidbekk/prettier-plugin-prisma)
+
 ### LaTeX
 
 - [**latexindent**](https://github.com/cmhughes/latexindent.pl)
@@ -764,6 +852,11 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**templ**](https://templ.guide/developer-tools/cli/#formatting-templ-files)
 
+### Svelte
+
+- [**prettier-plugin-svelte**](https://github.com/UnwrittenFun/prettier-plugin-svelte)
+- [**prettierd**](https://github.com/fsouza/prettierd)
+
 ### Text
 
 - [**autocorrect**](https://github.com/huacnlee/autocorrect)
@@ -772,6 +865,15 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Twig
 
 - [**twig-cs-fixer**](https://github.com/VincentLanglet/Twig-CS-Fixer)
+
+### Vue
+
+- [**Prettier**](https://prettier.io/)
+- [**prettierd**](https://github.com/fsouza/prettierd)
+
+### XHTML
+
+- [**tidy-html5**](https://github.com/htacg/tidy-html5)
 
 ### XML
 
