@@ -557,7 +557,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Zig
 
-- [**zigfmt**](https://github.com/ziglang/zig)
+- [**zigfmt**](https://fig.io/manual/zig/fmt)
 - [**zigformat**](https://github.com/Himujjal/zigformat)
 
 ### Zsh
@@ -809,6 +809,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### CSV
 
+- [**csvformat**](https://csvkit.readthedocs.io/en/latest/scripts/csvformat.html)
 - [**prettydiff**](https://github.com/prettydiff/prettydiff)
 
 ### GraphQL
