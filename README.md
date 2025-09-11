@@ -2,6 +2,9 @@
 
 > 📚 Curated list of code formatters for multiple languages and file types.
 
+📊 Total formatters: 345
+📚 Total categories (languages/types): 103
+
 A well-maintained collection of tools that automatically format your code and configs.
 Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
