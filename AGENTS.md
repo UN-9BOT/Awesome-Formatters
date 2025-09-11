@@ -1,8 +1,11 @@
 # AGENTS.md
 
-- Добавляй форматтеры только в `README.md`, сохраняя текущую структуру разделов.
-- Внутри подразделов — строгий алфавит; формат пункта: `- [**Tool**](url)`.
-- Только форматтеры (или линтер с режимом форматирования); один линк, каноничный.
-- Локально проверь `make fix`; коммить с ясным сообщением и открывай PR.
-- Если нет подходящей категории создай новую
-- ВНИМАНИЕ. Если идет добавление нескольких инструментов, то не создавай общую категорию для кучи инструментов. Найди для каждого инструмента свою категорию или создай новую.
+- I only add formulars in `README.md", so I hope this is a structural section.
+- Inside, edit - strogiy alфavit; format the text: `- [**Tool**](url)`.
+- Only formatters (or a linter with formatting mode); one link, canonical.
+- Fix locally; communicate with other people and reveal secrets.
+- If there is no suitable category, create a new one
+- WARNING. If you're adding multiple tools, don't create a general category for a bunch of tools. Find a category for each tool or create a new one.
+- There's no need to create "Additional Formatters" or anything else.
+- If I provide a list, always assign the tool to its category.
+- If I provide a tool and it's not a formatter, don't record it. But write to me about it.
