@@ -79,6 +79,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [YAML](#yaml)
   - [TOML](#toml)
   - [Dockerfile](#dockerfile)
+  - [Caddyfile](#caddyfile)
   - [HCL](#hcl)
   - [Terraform](#terraform)
   - [INI](#ini)
@@ -91,6 +92,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Cedar](#cedar)
   - [CMake](#cmake)
   - [CUE](#cue)
+  - [Dhall](#dhall)
   - [Dune](#dune)
   - [GN](#gn)
   - [Gherkin](#gherkin)
@@ -123,6 +125,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [BibTeX](#bibtex)
   - [Blade](#blade)
   - [ERB](#erb)
+  - [Pug](#pug)
   - [HTTP](#http)
   - [LaTeX](#latex)
   - [LilyPond](#lilypond)
@@ -477,6 +480,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ## Config & Infra Formats
 
+### Caddyfile
+
+- [**caddy fmt**](https://caddyserver.com/docs/command-line#caddy-fmt)
+
 ### KDL
 
 - [**kdl-fmt**](https://github.com/hougesen/kdlfmt)
@@ -549,6 +556,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### CUE
 
 - [**cue_fmt**](https://cuelang.org)
+
+### Dhall
+
+- [**dhall format**](https://dhall-lang.org)
 
 ### Dune
 
@@ -710,6 +721,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### BibTeX
 
+- [**bibclean**](https://github.com/tobywf/bibclean)
 - [**bibtex-tidy**](https://github.com/FlamingTempura/bibtex-tidy)
 
 ### Blade
@@ -719,6 +731,11 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### ERB
 
 - [**erb_format**](https://github.com/nebulab/erb-formatter)
+- [**htmlbeautifier**](https://github.com/threedaymonk/htmlbeautifier)
+
+### Pug
+
+- [**pug-beautifier**](https://github.com/vingorius/pug-beautifier)
 
 ### HTTP
 
