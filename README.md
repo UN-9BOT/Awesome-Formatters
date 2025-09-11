@@ -31,6 +31,8 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [CSS](#css)
   - [JS / TS](#js--ts)
   - [JSON](#json)
+  - [GraphQL](#graphql)
+  - [Ember/Handlebars](#emberhandlebars)
   - [Markdown](#markdown)
   - [GraphQL](#graphql)
 - [Editors & Universal Tools](#editors--universal-tools)
@@ -88,6 +90,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### YAML
 
+- [**Prettier**](https://prettier.io/)
 - [**yamlfmt**](https://github.com/google/yamlfmt)
 - [**Pretty YAML**](https://dprint.dev/plugins/yaml/)
 
@@ -136,9 +139,18 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### JSON
 
-- [**jq**](https://jqlang.github.io/jq/)
 - [**dprint-json**](https://dprint.dev/plugins/json/)
 - [**Biome**](https://biomejs.dev/)
+- [**jq**](https://jqlang.github.io/jq/)
+- [**Prettier**](https://prettier.io/)
+
+### GraphQL
+
+- [**Prettier**](https://prettier.io/)
+
+### Ember/Handlebars
+
+- [**Prettier**](https://prettier.io/)
 
 ### Markdown
 
