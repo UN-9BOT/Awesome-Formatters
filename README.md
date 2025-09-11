@@ -61,6 +61,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Objective-C](#objective-c)
   - [Objective-C++](#objective-c-1)
   - [OpenSCAD](#openscad)
+  - [Pascal](#pascal)
   - [Pawn](#pawn)
   - [Perl](#perl)
   - [PHP](#php)
@@ -337,6 +338,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Haskell
 
+- [**brittany**](https://github.com/lspitzner/brittany/blob/master/README.md)
 - [**fourmolu**](https://hackage.haskell.org/package/fourmolu)
 - [**hindent**](https://github.com/mihaimaruseac/hindent)
 - [**ormolu**](https://hackage.haskell.org/package/ormolu)
@@ -426,6 +428,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### OpenSCAD
 
 - [**openscad-format**](https://github.com/Maxattax97/openscad-format)
+
+### Pascal
+
+- [**ptop**](https://www.freepascal.org/docs-html/user/userse44.html)
 
 ### Pawn
 
