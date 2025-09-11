@@ -90,6 +90,13 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Verilog](#verilog)
   - [Zsh](#zsh)
   - [Zig](#zig)
+  - [Ada](#ada)
+  - [Apex](#apex)
+  - [Hoon](#hoon)
+  - [Idris](#idris)
+  - [Motoko](#motoko)
+  - [Scheme](#scheme)
+  - [Wolfram](#wolfram)
 - [Config & Infra Formats](#config--infra-formats)
   - [KDL](#kdl)
   - [SBT](#sbt)
@@ -575,6 +582,36 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### Zsh
 
 - [**shfmt**](https://github.com/mvdan/sh)
+
+### Ada
+
+- [**gnatformat**]([https://github.com/steve-cs/afmt](https://github.com/AdaCore/gnatformat))
+
+### Apex
+
+- [**prettier-plugin-apex**](https://github.com/dangmai/prettier-plugin-apex)
+
+### Hoon
+
+- [**hoon-format**]([https://github.com/fuuth/hoonfmt](https://github.com/tloncorp/hoon-format))
+
+### Idris
+
+- [**IdrisFMT**](https://github.com/hejfelix/IdrisFMT)
+
+### Motoko
+
+- [**prettier-plugin-motoko**](https://github.com/dfinity/prettier-plugin-motoko)
+- [**vscode-motoko**](https://github.com/dfinity/vscode-motoko)
+
+### Scheme
+
+- [**scmfmt**](https://github.com/paines/scmfmt)
+- [**schemat**](https://github.com/raviqqe/schemat)
+
+### Wolfram
+
+- [**codeformatter**](https://github.com/WolframResearch/codeformatter)
 
 ---
 
