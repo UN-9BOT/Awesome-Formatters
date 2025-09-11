@@ -780,8 +780,9 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**biome**](https://biomejs.dev/reference/cli/#biome-format)
 - [**biome-organize-imports**](https://github.com/biomejs/biome)
-- [**dprint**](https://dprint.dev/)
 - [**deno_fmt**](https://deno.land/manual/tools/formatter)
+- [**dprint**](https://dprint.dev/)
+- [**esformatter**](https://github.com/millermedeiros/esformatter)
 - [**eslint_d**](https://github.com/mantoni/eslint_d.js/)
 - [**js_beautify**](https://github.com/beautifier/js-beautify)
 - [**Prettier**](https://prettier.io/)
