@@ -39,37 +39,37 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Python
 
-- [**Black**](https://github.com/psf/black) – The uncompromising Python code formatter.
-- [**Ruff format**](https://docs.astral.sh/ruff/formatter/) – Fast Rust-based Python formatter.
-- [**YAPF**](https://github.com/google/yapf) – Configurable PEP8-compatible formatter.
+- [**Black**](https://github.com/psf/black)
+- [**Ruff format**](https://docs.astral.sh/ruff/formatter/)
+- [**YAPF**](https://github.com/google/yapf)
 
 ### Lua
 
-- [**StyLua**](https://github.com/JohnnyMorganz/StyLua) – Opinionated Lua code formatter.
-- [**LuaFormatter**](https://github.com/Koihik/LuaFormatter) – C++-like Lua code formatter.
+- [**StyLua**](https://github.com/JohnnyMorganz/StyLua)
+- [**LuaFormatter**](https://github.com/Koihik/LuaFormatter)
 
 ### C
 
-- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html) – Industry standard.
-- [**uncrustify**](https://github.com/uncrustify/uncrustify) – Highly configurable beautifier.
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
 ### C++
 
-- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html) – Industry standard.
-- [**uncrustify**](https://github.com/uncrustify/uncrustify) – Highly configurable beautifier.
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
 ### Rust
 
-- [**rustfmt**](https://github.com/rust-lang/rustfmt) – Official Rust formatter.
+- [**rustfmt**](https://github.com/rust-lang/rustfmt)
 
 ### Go
 
-- [**gofmt**](https://pkg.go.dev/cmd/gofmt) – Built-in Go formatter.
+- [**gofmt**](https://pkg.go.dev/cmd/gofmt)
 
 ### Bash
 
-- [**shfmt**](https://github.com/mvdan/sh) – POSIX/Bash/mksh shell script formatter.
-- [**beautysh**](https://github.com/lovesegfault/beautysh) – Python-based bash beautifier.
+- [**shfmt**](https://github.com/mvdan/sh)
+- [**beautysh**](https://github.com/lovesegfault/beautysh)
 
 ---
 
@@ -77,27 +77,27 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### KDL
 
-- [**kdl-fmt**](https://github.com/hougesen/kdlfmt) – A formatter for kdl documents.
+- [**kdl-fmt**](https://github.com/hougesen/kdlfmt)
 
 ### YAML
 
-- [**yamlfmt**](https://github.com/google/yamlfmt) – Google YAML formatter.
+- [**yamlfmt**](https://github.com/google/yamlfmt)
 
 ### TOML
 
-- [**taplo**](https://github.com/tamasfe/taplo) – LSP + formatter for TOML.
+- [**taplo**](https://github.com/tamasfe/taplo)
 
 ### HCL
 
-- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt) – Built-in.
+- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt)
 
 ### Terraform
 
-- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt) – Built-in.
+- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt)
 
 ### INI
 
-- [**prettier-plugin-ini**](https://github.com/kddnewton/prettier-plugin-ini) – A prettier plugin for INI files.
+- [**prettier-plugin-ini**](https://github.com/kddnewton/prettier-plugin-ini)
 
 ---
 
@@ -105,34 +105,34 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### HTML
 
-- [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
-- [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
+- [**Prettier**](https://prettier.io/)
+- [**dprint**](https://dprint.dev/)
 
 ### CSS
 
-- [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
-- [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
+- [**Prettier**](https://prettier.io/)
+- [**dprint**](https://dprint.dev/)
 
 ### JS
 
-- [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
-- [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
+- [**Prettier**](https://prettier.io/)
+- [**dprint**](https://dprint.dev/)
 
 ### JSON
 
-- [**jq**](https://jqlang.github.io/jq/) – CLI for formatting/filtering JSON.
-- [**dprint-json**](https://dprint.dev/plugins/json/) – Plugin for dprint.
+- [**jq**](https://jqlang.github.io/jq/)
+- [**dprint-json**](https://dprint.dev/plugins/json/)
 
 ### Markdown
 
-- [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap) – Opinionated Markdown formatting.
-- [**mdformat**](https://mdformat.readthedocs.io/) – Python-based pluggable Markdown formatter.
+- [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap)
+- [**mdformat**](https://mdformat.readthedocs.io/)
 
 ## Editors & Universal Tools
 
-- [**EditorConfig**](https://editorconfig.org/) – Shared code style definitions.
-- [**pre-commit**](https://pre-commit.com/) – Hook manager to run formatters automatically.
-- [**lint-staged**](https://github.com/okonet/lint-staged) – Run formatters on staged files.
+- [**EditorConfig**](https://editorconfig.org/)
+- [**pre-commit**](https://pre-commit.com/)
+- [**lint-staged**](https://github.com/okonet/lint-staged)
 
 ---
 

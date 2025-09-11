@@ -12,8 +12,8 @@ Thanks for considering contributing! 🎉
    - For shell-related tools, use the `Bash` subsection under Programming Languages.
    - Add your formatter under the proper language or file format.
    - Keep alphabetical order inside each subsection.
-   - Use the following format
-     `- [**ToolName**](https://link-to-repo-or-site) – Short description in one sentence.`
+   - Use the following format (no descriptions):
+     `- [**ToolName**](https://link-to-repo-or-site)`
 4. **Run make** locally (optional but recommended):
    make fix
 5. **Commit** with a clear message:
@@ -24,7 +24,7 @@ Thanks for considering contributing! 🎉
 
 - **Only formatters:** No general linters, IDEs, or unrelated tools — **unless the linter includes an automatic code formatting mode** (e.g., `ruff format`).
 - **One link per item:** Prefer canonical source (GitHub repo or official site).
-- **Short descriptions:** Max one line, neutral tone, no marketing language.
+- **No descriptions:** List only the tool link with its name in bold.
 
 ## Reporting Issues
 
