@@ -42,6 +42,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Grain](#grain)
   - [Groovy](#groovy)
   - [Haskell](#haskell)
+  - [Haxe](#haxe)
   - [Matlab](#matlab)
   - [Imba](#imba)
   - [Inko](#inko)
@@ -68,6 +69,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [PureScript](#purescript)
   - [Reason](#reason)
   - [R](#r)
+  - [Racket](#racket)
   - [ReScript](#rescript)
   - [Roc](#roc)
   - [Ruby](#ruby)
@@ -76,6 +78,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [SQL](#sql)
   - [Standard ML](#standard-ml)
   - [Swift](#swift)
+  - [Tcl](#tcl)
   - [TypeSpec](#typespec)
   - [Typst](#typst)
   - [VALA](#vala)
@@ -339,6 +342,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**ormolu**](https://hackage.haskell.org/package/ormolu)
 - [**stylish-haskell**](https://github.com/haskell/stylish-haskell)
 
+### Haxe
+
+- [**haxe-formatter**](https://github.com/HaxeCheckstyle/haxe-formatter)
+
 ### Matlab
 
 - [**matlab-formatter-vscode**](https://github.com/affenwiesel/matlab-formatter-vscode)
@@ -463,6 +470,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**air**](https://github.com/posit-dev/air)
 - [**styler**](https://github.com/devOpifex/r.nvim)
 
+### Racket
+
+- [**raco fmt**](https://docs.racket-lang.org/fmt/)
+
 ### ReScript
 
 - [**rescript format**](https://rescript-lang.org/)
@@ -507,6 +518,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**swift_format**](https://github.com/swiftlang/swift-format)
 - [**swiftformat**](https://github.com/nicklockwood/SwiftFormat)
 - [**swiftlint**](https://github.com/realm/SwiftLint)
+
+### Tcl
+
+- [**tclfmt**](https://wiki.tcl-lang.org/page/format)
 
 ### TypeSpec
 
