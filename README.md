@@ -14,6 +14,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Lua](#lua)
   - [C](#c)
   - [C++](#c-1)
+  - [Cairo](#cairo)
   - [Rust](#rust)
   - [Go](#go)
   - [Bash](#bash)
@@ -79,6 +80,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [SQL](#sql)
   - [Standard ML](#standard-ml)
   - [Swift](#swift)
+  - [TLA+](#tla)
   - [Tcl](#tcl)
   - [TypeSpec](#typespec)
   - [Typst](#typst)
@@ -126,6 +128,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Protocol Buffers](#protocol-buffers)
   - [Puppet](#puppet)
   - [Rego](#rego)
+  - [RON](#ron)
   - [SnakeMake](#snakemake)
   - [Tree-sitter Queries](#tree-sitter-queries)
   - [Ziggy](#ziggy)
@@ -208,6 +211,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
 - [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
+### Cairo
+
+- [**scarb fmt**](https://docs.swmansion.com/scarb/docs/guides/formatting.html)
+
 ### Rust
 
 - [**dioxus**](https://github.com/dioxuslabs/dioxus)
@@ -242,6 +249,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### GLSL
 
 - [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**prettier-plugin-glsl**](https://github.com/NaridaL/glsl-language-toolkit/tree/main/packages/prettier-plugin-glsl)
 
 ### BrighterScript
 
@@ -387,7 +395,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Nim
 
-- [**nimpretty**](https://github.com/nim-lang/nim)
+- [**nimpretty**](https://nim-lang.github.io/Nim/tools.html)
 - [**nph**](https://github.com/arnetheduck/nph)
 
 ### Nickel
@@ -525,6 +533,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**swiftformat**](https://github.com/nicklockwood/SwiftFormat)
 - [**swiftlint**](https://github.com/realm/SwiftLint)
 
+### TLA+
+
+- [**tlafmt**](https://github.com/domodwyer/tlafmt)
+
 ### Tcl
 
 - [**tclfmt**](https://wiki.tcl-lang.org/page/format)
@@ -541,7 +553,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### V
 
-- [**v**](https://vlang.io)
+- [**v**](https://docs.vlang.io/tools.html#v-fmt)
 
 ### VALA
 
@@ -726,6 +738,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**opa_fmt**](https://www.openpolicyagent.org/docs/latest/cli/#opa-fmt)
 
+### RON
+
+- [**ronfmt**](https://github.com/barafael/ronfmt)
+
 ### SnakeMake
 
 - [**snakefmt**](https://github.com/snakemake/snakefmt)
@@ -875,7 +891,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### QML
 
-- [**qmlformat**](https://doc.qt.io/qt-6//qtqml-tooling-qmlformat.html)
+- [**qmlformat**](https://doc.qt.io/qt-6/qtqml-tooling-qmlformat.html)
 
 ### reStructuredText
 
