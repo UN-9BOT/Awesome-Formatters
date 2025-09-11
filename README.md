@@ -787,6 +787,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**js_beautify**](https://github.com/beautifier/js-beautify)
 - [**Prettier**](https://prettier.io/)
 - [**prettierd**](https://github.com/fsouza/prettierd)
+- [**semistandard**](https://github.com/standard/semistandard)
 - [**standardjs**](https://standardjs.com)
 
 ### JSON
