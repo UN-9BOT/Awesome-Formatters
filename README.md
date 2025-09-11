@@ -17,19 +17,22 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Rust](#rust)
   - [Go](#go)
   - [Bash](#bash)
+  - [Jupyter](#jupyter)
 - [Config & Infra Formats](#config--infra-formats)
   - [KDL](#kdl)
   - [YAML](#yaml)
   - [TOML](#toml)
+  - [Dockerfile](#dockerfile)
   - [HCL](#hcl)
   - [Terraform](#terraform)
   - [INI](#ini)
 - [Web & Markup](#web--markup)
   - [HTML](#html)
   - [CSS](#css)
-  - [JS](#js)
+  - [JS / TS](#js--ts)
   - [JSON](#json)
   - [Markdown](#markdown)
+  - [GraphQL](#graphql)
 - [Editors & Universal Tools](#editors--universal-tools)
 - [Resources](#resources)
 
@@ -71,6 +74,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**shfmt**](https://github.com/mvdan/sh)
 - [**beautysh**](https://github.com/lovesegfault/beautysh)
 
+### Jupyter
+
+- [**dprint Jupyter**](https://dprint.dev/plugins/jupyter/)
+
 ---
 
 ## Config & Infra Formats
@@ -82,10 +89,16 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### YAML
 
 - [**yamlfmt**](https://github.com/google/yamlfmt)
+- [**Pretty YAML**](https://dprint.dev/plugins/yaml/)
 
 ### TOML
 
 - [**taplo**](https://github.com/tamasfe/taplo)
+- [**dprint TOML**](https://dprint.dev/plugins/toml/)
+
+### Dockerfile
+
+- [**dprint Dockerfile**](https://dprint.dev/plugins/dockerfile/)
 
 ### HCL
 
@@ -107,26 +120,35 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**Prettier**](https://prettier.io/)
 - [**dprint**](https://dprint.dev/)
+- [**markup_fmt**](https://github.com/dprint/markup_fmt)
 
 ### CSS
 
 - [**Prettier**](https://prettier.io/)
 - [**dprint**](https://dprint.dev/)
+- [**Malva**](https://github.com/dprint/malva) – CSS/SCSS/Sass/Less
 
-### JS
+### JS / TS
 
 - [**Prettier**](https://prettier.io/)
 - [**dprint**](https://dprint.dev/)
+- [**Biome**](https://biomejs.dev/)
 
 ### JSON
 
 - [**jq**](https://jqlang.github.io/jq/)
 - [**dprint-json**](https://dprint.dev/plugins/json/)
+- [**Biome**](https://biomejs.dev/)
 
 ### Markdown
 
 - [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap)
 - [**mdformat**](https://mdformat.readthedocs.io/)
+- [**dprint Markdown**](https://dprint.dev/plugins/markdown/)
+
+### GraphQL
+
+- [**Pretty GraphQL**](https://github.com/dprint/pretty-graphql)
 
 ## Editors & Universal Tools
 
