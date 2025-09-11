@@ -239,6 +239,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### C\#
 
 - [**csharpier**](https://github.com/belav/csharpier)
+- [**dotnet-format**](https://learn.microsoft.com/ru-ru/dotnet/core/tools/dotnet-format)
 
 ### Dart
 
@@ -412,6 +413,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Ruby
 
+- [**prettier-plugin-ruby**](https://github.com/prettier/plugin-ruby)
 - [**rubocop**](https://github.com/rubocop/rubocop)
 - [**rubyfmt**](https://github.com/fables-tales/rubyfmt)
 - [**rufo**](https://github.com/ruby-formatter/rufo)
@@ -650,16 +652,17 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### CSS
 
 - [**css_beautify**](https://github.com/beautifier/js-beautify)
+- [**csscomb**](https://github.com/csscomb/csscomb.js)
 - [**dprint**](https://dprint.dev/)
 - [**Malva**](https://github.com/dprint/malva)
 - [**Prettier**](https://prettier.io/)
+- [**prettier-plugin-tailwindcss**](https://github.com/tailwindlabs/prettier-plugin-tailwindcss)
 - [**rustywind**](https://github.com/avencera/rustywind)
 - [**stylelint**](https://github.com/stylelint/stylelint)
 
 ### JS / TS
 
 - [**biome**](https://biomejs.dev/reference/cli/#biome-format)
-- [**biome-check**](https://biomejs.dev/reference/cli/#biome-check)
 - [**biome-organize-imports**](https://github.com/biomejs/biome)
 - [**dprint**](https://dprint.dev/)
 - [**deno_fmt**](https://deno.land/manual/tools/formatter)
@@ -672,8 +675,6 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### JSON
 
 - [**biome**](https://biomejs.dev/reference/cli/#biome-format)
-- [**biome-check**](https://biomejs.dev/reference/cli/#biome-check)
-- [**biome-organize-imports**](https://github.com/biomejs/biome)
 - [**deno_fmt**](https://deno.land/manual/tools/formatter)
 - [**dprint-json**](https://dprint.dev/plugins/json/)
 - [**fixjson**](https://github.com/rhysd/fixjson)
