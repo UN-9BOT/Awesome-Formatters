@@ -2,7 +2,7 @@
 
 > 📚 Curated list of code formatters for multiple languages and file types.
 
-A well-maintained collection of tools that automatically format your code and configs.  
+A well-maintained collection of tools that automatically format your code and configs.
 Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ---
@@ -44,41 +44,333 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Python
 
+- [**auto_optional**](https://auto-optional.daanluttik.nl/)
+- [**autoflake**](https://github.com/PyCQA/autoflake)
+- [**autopep8**](https://github.com/hhatto/autopep8)
 - [**Black**](https://github.com/psf/black)
+- [**blue**](https://github.com/grantjenks/blue)
+- [**darker**](https://github.com/akaihola/darker)
+- [**docformatter**](https://pypi.org/project/docformatter/)
+- [**isort**](https://github.com/PyCQA/isort)
+- [**pycln**](https://github.com/hadialqattan/pycln)
+- [**pyink**](https://github.com/google/pyink)
+- [**pyproject-fmt**](https://github.com/tox-dev/toml-fmt/tree/main/pyproject-fmt)
+- [**pyupgrade**](https://github.com/asottile/pyupgrade)
+- [**reorder-python-imports**](https://github.com/asottile/reorder-python-imports)
 - [**Ruff format**](https://docs.astral.sh/ruff/formatter/)
+- [**ruff_fix**](https://docs.astral.sh/ruff/)
+- [**ruff_format**](https://docs.astral.sh/ruff/)
+- [**ruff_organize_imports**](https://docs.astral.sh/ruff/)
+- [**ufmt**](https://github.com/omnilib/ufmt)
+- [**usort**](https://github.com/facebook/usort)
 - [**YAPF**](https://github.com/google/yapf)
 
 ### Lua
 
+- [**lua-format**](https://github.com/Koihik/LuaFormatter)
 - [**StyLua**](https://github.com/JohnnyMorganz/StyLua)
-- [**LuaFormatter**](https://github.com/Koihik/LuaFormatter)
 
 ### C
 
 - [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
+- [**indent**](https://www.gnu.org/software/indent/)
 - [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
 ### C++
 
+- [**astyle**](https://astyle.sourceforge.net/astyle.html)
 - [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html)
 - [**uncrustify**](https://github.com/uncrustify/uncrustify)
 
 ### Rust
 
+- [**dioxus**](https://github.com/dioxuslabs/dioxus)
+- [**leptosfmt**](https://github.com/bram209/leptosfmt)
 - [**rustfmt**](https://github.com/rust-lang/rustfmt)
+- [**yew-fmt**](https://github.com/schvv31n/yew-fmt)
 
 ### Go
 
+- [**crlfmt**](https://github.com/cockroachdb/crlfmt)
+- [**gci**](https://github.com/daixiang0/gci)
 - [**gofmt**](https://pkg.go.dev/cmd/gofmt)
+- [**gofumpt**](https://github.com/mvdan/gofumpt)
+- [**goimports**](https://pkg.go.dev/golang.org/x/tools/cmd/goimports)
+- [**goimports-reviser**](https://github.com/incu6us/goimports-reviser)
+- [**golangci-lint**](https://golangci-lint.run/usage/configuration/#fmt)
+- [**golines**](https://github.com/segmentio/golines)
 
 ### Bash
 
-- [**shfmt**](https://github.com/mvdan/sh)
 - [**beautysh**](https://github.com/lovesegfault/beautysh)
+- [**shfmt**](https://github.com/mvdan/sh)
 
 ### Jupyter
 
 - [**dprint Jupyter**](https://dprint.dev/plugins/jupyter/)
+
+### Assembly
+
+- [**asmfmt**](https://github.com/klauspost/asmfmt)
+
+### BrighterScript
+
+- [**bsfmt**](https://github.com/rokucommunity/brighterscript-formatter)
+
+### Caramel
+
+- [**caramel_fmt**](https://caramel.run/manual/reference/cli/fmt.html)
+
+### Clojure
+
+- [**cljfmt**](https://github.com/weavejester/cljfmt)
+- [**cljstyle**](https://github.com/greglook/cljstyle)
+- [**joker**](https://github.com/candid82/joker)
+- [**standard-clj**](https://github.com/oakmac/standard-clojure-style-js)
+- [**zprint**](https://github.com/kkinnear/zprint)
+
+### CodeQL
+
+- [**codeql**](https://docs.github.com/en/code-security/codeql-cli/codeql-cli-manual/query-format)
+
+### Crystal
+
+- [**crystal**](https://crystal-lang.org/)
+
+### C\#
+
+- [**csharpier**](https://github.com/belav/csharpier)
+
+### Dart
+
+- [**dart_format**](https://dart.dev/tools/dart-format)
+- [**dcm_fix**](https://dcm.dev/docs/cli/formatting/fix/)
+- [**dcm_format**](https://dcm.dev/docs/cli/formatting/format/)
+
+### D
+
+- [**dfmt**](https://github.com/dlang-community/dfmt)
+
+### D2
+
+- [**d2**](https://github.com/terrastruct/d2)
+
+### Elixir
+
+- [**mix**](https://hexdocs.pm/mix/main/Mix.Tasks.Format.html)
+
+### Elm
+
+- [**elm_format**](https://github.com/avh4/elm-format)
+
+### Erlang
+
+- [**efmt**](https://github.com/sile/efmt)
+- [**erlfmt**](https://github.com/WhatsApp/erlfmt)
+
+### F\#
+
+- [**fantomas**](https://github.com/fsprojects/fantomas)
+
+### Fennel
+
+- [**fnlfmt**](https://git.sr.ht/~technomancy/fnlfmt)
+
+### Fish
+
+- [**fish_indent**](https://fishshell.com/docs/current/cmds/fish_indent.html)
+
+### Fortran
+
+- [**findent**](https://github.com/wvermin/findent)
+- [**fprettify**](https://github.com/fortran-lang/fprettify)
+
+### GDScript
+
+- [**gdformat**](https://github.com/Scony/godot-gdscript-toolkit)
+
+### Gleam
+
+- [**gleam**](https://github.com/gleam-lang/gleam)
+
+### Gluon
+
+- [**gluon_fmt**](https://github.com/gluon-lang/gluon)
+
+### Grain
+
+- [**grain_format**](https://grain-lang.org/docs/tooling/grain_cli#grain-format)
+
+### Groovy
+
+- [**npm-groovy-lint**](https://github.com/nvuillam/npm-groovy-lint)
+
+### Haskell
+
+- [**fourmolu**](https://hackage.haskell.org/package/fourmolu)
+- [**hindent**](https://github.com/mihaimaruseac/hindent)
+- [**ormolu**](https://hackage.haskell.org/package/ormolu)
+- [**stylish-haskell**](https://github.com/haskell/stylish-haskell)
+
+### Imba
+
+- [**imba_fmt**](https://imba.io/)
+
+### Inko
+
+- [**inko**](https://inko-lang.org/)
+
+### Janet
+
+- [**janet-format**](https://github.com/janet-lang/spork)
+
+### Java
+
+- [**google-java-format**](https://github.com/google/google-java-format)
+
+### Julia
+
+- [**runic**](https://github.com/fredrikekre/Runic.jl)
+
+### Kotlin
+
+- [**ktfmt**](https://github.com/facebook/ktfmt)
+- [**ktlint**](https://ktlint.github.io/)
+
+### Liquidsoap
+
+- [**liquidsoap-prettier**](https://github.com/savonet/liquidsoap-prettier)
+
+### Mojo
+
+- [**mojo_format**](https://docs.modular.com/mojo/cli/format)
+
+### Nim
+
+- [**nimpretty**](https://github.com/nim-lang/nim)
+- [**nph**](https://github.com/arnetheduck/nph)
+
+### Nickel
+
+- [**nickel**](https://nickel-lang.org/)
+
+### Nix
+
+- [**alejandra**](https://kamadorueda.com/alejandra/)
+- [**nixfmt**](https://github.com/NixOS/nixfmt)
+- [**nixpkgs_fmt**](https://github.com/nix-community/nixpkgs-fmt)
+
+### Nushell
+
+- [**nufmt**](https://github.com/nushell/nufmt)
+
+### OCaml
+
+- [**ocamlformat**](https://github.com/ocaml-ppx/ocamlformat)
+- [**ocp-indent**](https://github.com/OCamlPro/ocp-indent)
+
+### Odin
+
+- [**odinfmt**](https://github.com/DanielGavin/ols)
+
+### Perl
+
+- [**perlimports**](https://github.com/perl-ide/App-perlimports)
+- [**perltidy**](https://github.com/perltidy/perltidy)
+
+### PHP
+
+- [**easy-coding-standard**](https://github.com/easy-coding-standard/easy-coding-standard)
+- [**mago_format**](https://github.com/carthage-software/mago)
+- [**mago_lint**](https://github.com/carthage-software/mago)
+- [**php_cs_fixer**](https://github.com/PHP-CS-Fixer/PHP-CS-Fixer)
+- [**phpcbf**](https://phpqa.io/projects/phpcbf.html)
+- [**phpinsights**](https://github.com/nunomaduro/phpinsights)
+- [**pint**](https://github.com/laravel/pint)
+- [**pretty-php**](https://github.com/lkrms/pretty-php)
+- [**tlint**](https://github.com/tighten/tlint)
+
+### Prolog
+
+- [**prolog**](https://github.com/jamesnvc/lsp_server)
+
+### PureScript
+
+- [**purs-tidy**](https://github.com/natefaubion/purescript-tidy)
+
+### R
+
+- [**air**](https://github.com/posit-dev/air)
+- [**styler**](https://github.com/devOpifex/r.nvim)
+
+### ReScript
+
+- [**rescript-format**](https://rescript-lang.org/)
+
+### Roc
+
+- [**roc**](https://github.com/roc-lang/roc)
+
+### Ruby
+
+- [**rubocop**](https://github.com/rubocop/rubocop)
+- [**rubyfmt**](https://github.com/fables-tales/rubyfmt)
+- [**rufo**](https://github.com/ruby-formatter/rufo)
+- [**standardrb**](https://github.com/standardrb/standard)
+- [**syntax_tree**](https://github.com/ruby-syntax-tree/syntax_tree)
+
+### Scala
+
+- [**scalafmt**](https://github.com/scalameta/scalafmt)
+
+### Solidity
+
+- [**forge_fmt**](https://github.com/foundry-rs/foundry)
+
+### SQL
+
+- [**pg_format**](https://github.com/darold/pgFormatter)
+- [**sleek**](https://github.com/nrempel/sleek)
+- [**sql_formatter**](https://github.com/sql-formatter-org/sql-formatter)
+- [**sqlfluff**](https://github.com/sqlfluff/sqlfluff)
+- [**sqlfmt**](https://docs.sqlfmt.com)
+- [**sqruff**](https://github.com/quarylabs/sqruff)
+
+### Standard ML
+
+- [**smlfmt**](https://github.com/shwestrick/smlfmt)
+
+### Swift
+
+- [**swift**](https://github.com/swiftlang/swift-format)
+- [**swift_format**](https://github.com/swiftlang/swift-format)
+- [**swiftformat**](https://github.com/nicklockwood/SwiftFormat)
+- [**swiftlint**](https://github.com/realm/SwiftLint)
+
+### TypeSpec
+
+- [**typespec**](https://github.com/microsoft/typespec)
+
+### Typst
+
+- [**prettypst**](https://github.com/antonWetzel/prettypst)
+- [**typstyle**](https://github.com/Enter-tainer/typstyle)
+
+### V
+
+- [**v**](https://vlang.io)
+
+### VHDL
+
+- [**vsg**](https://github.com/jeremiah-c-leary/vhdl-style-guide)
+
+### Verilog
+
+- [**verible**](https://github.com/chipsalliance/verible/blob/master/verilog/tools/formatter/README.md)
+
+### Zig
+
+- [**zigfmt**](https://github.com/ziglang/zig)
 
 ---
 
@@ -91,21 +383,26 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 ### YAML
 
 - [**Prettier**](https://prettier.io/)
-- [**yamlfmt**](https://github.com/google/yamlfmt)
 - [**Pretty YAML**](https://dprint.dev/plugins/yaml/)
+- [**yamlfix**](https://github.com/lyz-code/yamlfix)
+- [**yamlfmt**](https://github.com/google/yamlfmt)
+- [**yq**](https://github.com/mikefarah/yq)
 
 ### TOML
 
-- [**taplo**](https://github.com/tamasfe/taplo)
 - [**dprint TOML**](https://dprint.dev/plugins/toml/)
+- [**taplo**](https://github.com/tamasfe/taplo)
+- [**tombi**](https://github.com/tombi-toml/tombi)
 
 ### Dockerfile
 
+- [**dockerfmt**](https://github.com/reteps/dockerfmt)
 - [**dprint Dockerfile**](https://dprint.dev/plugins/dockerfile/)
 
 ### HCL
 
-- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt)
+- [**hclfmt**](https://github.com/fatih/hclfmt)
+- [**terragrunt_hclfmt**](https://terragrunt.gruntwork.io/docs/reference/cli-options/#hclfmt)
 
 ### Terraform
 
@@ -115,38 +412,181 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**prettier-plugin-ini**](https://github.com/kddnewton/prettier-plugin-ini)
 
+### Android BP
+
+- [**bpfmt**](https://source.android.com/docs/setup/reference/androidbp)
+
+### Ansible
+
+- [**ansible-lint**](https://github.com/ansible/ansible-lint)
+
+### Bazel
+
+- [**buildifier**](https://github.com/bazelbuild/buildtools/tree/master/buildifier)
+
+### Beancount
+
+- [**bean-format**](https://beancount.github.io/docs/running_beancount_and_generating_reports.html#bean-format)
+
+### Bicep
+
+- [**bicep**](https://github.com/Azure/bicep)
+
+### Cabal
+
+- [**cabal_fmt**](https://hackage.haskell.org/package/cabal-fmt)
+
+### Cedar
+
+- [**cedar**](https://github.com/cedar-policy/cedar)
+
+### CMake
+
+- [**cmake_format**](https://github.com/cheshirekow/cmake_format)
+- [**gersemi**](https://github.com/BlankSpruce/gersemi)
+
+### CUE
+
+- [**cue_fmt**](https://cuelang.org)
+
+### Dune
+
+- [**format-dune-file**](https://github.com/ocaml/dune)
+
+### GN
+
+- [**gn**](https://gn.googlesource.com/gn/)
+
+### Gherkin
+
+- [**ghokin**](https://github.com/antham/ghokin)
+- [**reformat-gherkin**](https://github.com/ducminh-phan/reformat-gherkin)
+
+### Gradle
+
+- [**spotless_gradle**](https://github.com/diffplug/spotless)
+
+### Hledger
+
+- [**hledger-fmt**](https://github.com/mondeja/hledger-fmt)
+
+### Hurl
+
+- [**hurlfmt**](https://hurl.dev/)
+
+### Justfile
+
+- [**just**](https://github.com/casey/just)
+
+### Jsonnet
+
+- [**jsonnetfmt**](https://github.com/google/go-jsonnet/tree/master/cmd/jsonnetfmt)
+
+### KCL
+
+- [**kcl**](https://www.kcl-lang.io/docs/tools/cli/kcl/fmt)
+
+### Makefile
+
+- [**bake**](https://github.com/EbodShojaei/bake)
+
+### Maven
+
+- [**spotless_maven**](https://github.com/diffplug/spotless)
+
+### Nginx
+
+- [**nginxfmt**](https://github.com/slomkowski/nginx-config-formatter)
+
+### Nomad
+
+- [**nomad_fmt**](https://developer.hashicorp.com/nomad/docs/commands/fmt)
+
+### OpenTofu
+
+- [**tofu_fmt**](https://opentofu.org/docs/cli/commands/fmt/)
+
+### Packer
+
+- [**packer_fmt**](https://developer.hashicorp.com/packer/docs/commands/fmt)
+
+### Protocol Buffers
+
+- [**buf**](https://buf.build/docs/reference/cli/buf/format)
+
+### Puppet
+
+- [**puppet-lint**](https://github.com/puppetlabs/puppet-lint)
+
+### Rego
+
+- [**opa_fmt**](https://www.openpolicyagent.org/docs/latest/cli/#opa-fmt)
+
+### SnakeMake
+
+- [**snakefmt**](https://github.com/snakemake/snakefmt)
+
+### Tree-sitter Queries
+
+- [**format-queries**](https://github.com/nvim-treesitter/nvim-treesitter/blob/main/CONTRIBUTING.md#formatting)
+
+### Ziggy
+
+- [**ziggy fmt**](https://ziggy-lang.io/documentation/ziggy-fmt/)
+
 ---
 
 ## Web & Markup
 
 ### HTML
 
-- [**Prettier**](https://prettier.io/)
+- [**djlint**](https://github.com/Riverside-Healthcare/djLint)
 - [**dprint**](https://dprint.dev/)
+- [**html_beautify**](https://github.com/beautifier/js-beautify)
+- [**htmlbeautifier**](https://github.com/threedaymonk/htmlbeautifier)
 - [**markup_fmt**](https://github.com/dprint/markup_fmt)
+- [**Prettier**](https://prettier.io/)
+- [**superhtml**](https://github.com/kristoff-it/superhtml)
 
 ### CSS
 
-- [**Prettier**](https://prettier.io/)
+- [**css_beautify**](https://github.com/beautifier/js-beautify)
 - [**dprint**](https://dprint.dev/)
-- [**Malva**](https://github.com/dprint/malva) – CSS/SCSS/Sass/Less
+- [**Malva**](https://github.com/dprint/malva)
+- [**Prettier**](https://prettier.io/)
+- [**rustywind**](https://github.com/avencera/rustywind)
+- [**stylelint**](https://github.com/stylelint/stylelint)
 
 ### JS / TS
 
-- [**Prettier**](https://prettier.io/)
+- [**biome**](https://biomejs.dev/reference/cli/#biome-format)
+- [**biome-check**](https://biomejs.dev/reference/cli/#biome-check)
+- [**biome-organize-imports**](https://github.com/biomejs/biome)
 - [**dprint**](https://dprint.dev/)
-- [**Biome**](https://biomejs.dev/)
+- [**deno_fmt**](https://deno.land/manual/tools/formatter)
+- [**eslint_d**](https://github.com/mantoni/eslint_d.js/)
+- [**js_beautify**](https://github.com/beautifier/js-beautify)
+- [**Prettier**](https://prettier.io/)
+- [**prettierd**](https://github.com/fsouza/prettierd)
+- [**standardjs**](https://standardjs.com)
 
 ### JSON
 
+- [**biome**](https://biomejs.dev/reference/cli/#biome-format)
+- [**biome-check**](https://biomejs.dev/reference/cli/#biome-check)
+- [**biome-organize-imports**](https://github.com/biomejs/biome)
+- [**deno_fmt**](https://deno.land/manual/tools/formatter)
 - [**dprint-json**](https://dprint.dev/plugins/json/)
-- [**Biome**](https://biomejs.dev/)
+- [**fixjson**](https://github.com/rhysd/fixjson)
+- [**gojq**](https://github.com/itchyny/gojq)
 - [**jq**](https://jqlang.github.io/jq/)
 - [**Prettier**](https://prettier.io/)
+- [**yq**](https://github.com/mikefarah/yq)
 
 ### GraphQL
 
 - [**Prettier**](https://prettier.io/)
+- [**Pretty GraphQL**](https://github.com/dprint/pretty-graphql)
 
 ### Ember/Handlebars
 
@@ -154,19 +594,92 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Markdown
 
-- [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap)
-- [**mdformat**](https://mdformat.readthedocs.io/)
+- [**cbfmt**](https://github.com/lukas-reineke/cbfmt)
+- [**deno_fmt**](https://deno.land/manual/tools/formatter)
+- [**doctoc**](https://github.com/thlorenz/doctoc)
 - [**dprint Markdown**](https://dprint.dev/plugins/markdown/)
+- [**markdown-toc**](https://github.com/jonschlinkert/markdown-toc)
+- [**markdownfmt**](https://github.com/shurcooL/markdownfmt)
+- [**markdownlint**](https://github.com/DavidAnson/markdownlint)
+- [**markdownlint-cli2**](https://github.com/DavidAnson/markdownlint-cli2)
+- [**mdformat**](https://github.com/executablebooks/mdformat)
+- [**mdsf**](https://github.com/hougesen/mdsf)
+- [**mdslw**](https://github.com/razziel89/mdslw)
+- [**Prettier Markdown**](https://prettier.io/docs/en/options.html#prose-wrap)
+- [**pymarkdownlnt**](https://github.com/jackdewinter/pymarkdown)
 
-### GraphQL
+### BibTeX
 
-- [**Pretty GraphQL**](https://github.com/dprint/pretty-graphql)
+- [**bibtex-tidy**](https://github.com/FlamingTempura/bibtex-tidy)
+
+### Blade
+
+- [**blade-formatter**](https://github.com/shufo/blade-formatter)
+
+### ERB
+
+- [**erb_format**](https://github.com/nebulab/erb-formatter)
+
+### HTTP
+
+- [**kulala-fmt**](https://github.com/mistweaverco/kulala-fmt)
+
+### LaTeX
+
+- [**latexindent**](https://github.com/cmhughes/latexindent.pl)
+- [**llf**](https://repo.or.cz/llf.git)
+- [**tex-fmt**](https://github.com/WGUNDERWOOD/tex-fmt)
+
+### LilyPond
+
+- [**python-ly**](https://github.com/frescobaldi/python-ly)
+
+### QML
+
+- [**qmlformat**](https://doc.qt.io/qt-6//qtqml-tooling-qmlformat.html)
+
+### reStructuredText
+
+- [**docstrfmt**](https://github.com/LilSpazJoekp/docstrfmt)
+- [**rstfmt**](https://github.com/dzhu/rstfmt)
+
+### templ
+
+- [**templ**](https://templ.guide/developer-tools/cli/#formatting-templ-files)
+
+### Text
+
+- [**autocorrect**](https://github.com/huacnlee/autocorrect)
+- [**pangu**](https://github.com/vinta/pangu.py)
+
+### Twig
+
+- [**twig-cs-fixer**](https://github.com/VincentLanglet/Twig-CS-Fixer)
+
+### XML
+
+- [**xmlformatter**](https://github.com/pamoller/xmlformatter)
+- [**xmllint**](http://xmlsoft.org/xmllint.html)
+- [**xmlstarlet**](http://xmlstar.sourceforge.net/)
+
+---
 
 ## Editors & Universal Tools
 
+- [**ast-grep**](https://ast-grep.github.io/)
+- [**codespell**](https://github.com/codespell-project/codespell)
+- [**commitmsgfmt**](https://gitlab.com/mkjeldsen/commitmsgfmt)
+- [**dprint**](https://github.com/dprint/dprint)
 - [**EditorConfig**](https://editorconfig.org/)
-- [**pre-commit**](https://pre-commit.com/)
+- [**injected**](doc/advanced_topics.md#injected-language-formatting-code-blocks)
+- [**keep-sorted**](https://github.com/google/keep-sorted)
 - [**lint-staged**](https://github.com/okonet/lint-staged)
+- [**pre-commit**](https://pre-commit.com/)
+- [**squeeze_blanks**](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html#cat-invocation)
+- [**treefmt**](https://github.com/numtide/treefmt)
+- [**trim_newlines**](https://github.com/stevearc/conform.nvim/blob/master/lua/conform/formatters/trim_newlines.lua)
+- [**trim_whitespace**](https://github.com/stevearc/conform.nvim/blob/master/lua/conform/formatters/trim_whitespace.lua)
+- [**typos**](https://github.com/crate-ci/typos)
 
 ---
 
@@ -178,13 +691,13 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ## Contributing
 
-Contributions welcome!  
-Please read the [contribution guidelines](CONTRIBUTING.md) first.  
+Contributions welcome!
+Please read the [contribution guidelines](CONTRIBUTING.md) first.
 Follow [Awesome List guidelines](https://github.com/sindresorhus/awesome/blob/main/awesome.md).
 
 ---
 
 ## License
 
-[![CC0](https://licensebuttons.net/l/zero/1.0/80x15.png)](https://creativecommons.org/publicdomain/zero/1.0/)  
+[![CC0](https://licensebuttons.net/l/zero/1.0/80x15.png)](https://creativecommons.org/publicdomain/zero/1.0/)
 This work is licensed under a [CC0 1.0 Universal](LICENSE) license.
