@@ -12,17 +12,21 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [Programming Languages](#programming-languages)
   - [Python](#python)
   - [Lua](#lua)
-  - [C / C++](#c--c)
+  - [C](#c)
+  - [C++](#c-1)
   - [Rust](#rust)
   - [Go](#go)
 - [Config & Infra Formats](#config--infra-formats)
   - [KDL](#kdl)
   - [YAML](#yaml)
   - [TOML](#toml)
-  - [HCL / Terraform](#hcl--terraform)
+  - [HCL](#hcl)
+  - [Terraform](#terraform)
   - [INI](#ini)
 - [Web & Markup](#web--markup)
-  - [HTML / CSS / JS](#html--css--js)
+  - [HTML](#html)
+  - [CSS](#css)
+  - [JS](#js)
   - [JSON](#json)
   - [Markdown](#markdown)
 - [Shell & Scripting](#shell--scripting)
@@ -44,7 +48,12 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**StyLua**](https://github.com/JohnnyMorganz/StyLua) – Opinionated Lua code formatter.
 - [**LuaFormatter**](https://github.com/Koihik/LuaFormatter) – C++-like Lua code formatter.
 
-### C / C++
+### C
+
+- [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html) – Industry standard.
+- [**uncrustify**](https://github.com/uncrustify/uncrustify) – Highly configurable beautifier.
+
+### C++
 
 - [**clang-format**](https://clang.llvm.org/docs/ClangFormat.html) – Industry standard.
 - [**uncrustify**](https://github.com/uncrustify/uncrustify) – Highly configurable beautifier.
@@ -73,7 +82,11 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**taplo**](https://github.com/tamasfe/taplo) – LSP + formatter for TOML.
 
-### HCL / Terraform
+### HCL
+
+- [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt) – Built-in.
+
+### Terraform
 
 - [**terraform fmt**](https://developer.hashicorp.com/terraform/cli/commands/fmt) – Built-in.
 
@@ -85,7 +98,17 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ## Web & Markup
 
-### HTML / CSS / JS
+### HTML
+
+- [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
+- [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
+
+### CSS
+
+- [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
+- [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
+
+### JS
 
 - [**Prettier**](https://prettier.io/) – Formatter for JS, TS, HTML, CSS.
 - [**dprint**](https://dprint.dev/) – Fast alternative with plugins.
