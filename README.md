@@ -715,6 +715,14 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**ziggy fmt**](https://ziggy-lang.io/documentation/ziggy-fmt/)
 
+### Git
+
+- [**commitmsgfmt**](https://gitlab.com/mkjeldsen/commitmsgfmt)
+
+### editorconfig
+
+- [**EditorConfig**](https://editorconfig.org/)
+
 ---
 
 ## Web & Markup
@@ -883,21 +891,9 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ---
 
-## Editors & Universal Tools
+## Misspelling
 
-- [**ast-grep**](https://ast-grep.github.io/)
 - [**codespell**](https://github.com/codespell-project/codespell)
-- [**commitmsgfmt**](https://gitlab.com/mkjeldsen/commitmsgfmt)
-- [**dprint**](https://github.com/dprint/dprint)
-- [**EditorConfig**](https://editorconfig.org/)
-- [**injected**](doc/advanced_topics.md#injected-language-formatting-code-blocks)
-- [**keep-sorted**](https://github.com/google/keep-sorted)
-- [**lint-staged**](https://github.com/okonet/lint-staged)
-- [**pre-commit**](https://pre-commit.com/)
-- [**squeeze_blanks**](https://www.gnu.org/software/coreutils/manual/html_node/cat-invocation.html#cat-invocation)
-- [**treefmt**](https://github.com/numtide/treefmt)
-- [**trim_newlines**](https://github.com/stevearc/conform.nvim/blob/master/lua/conform/formatters/trim_newlines.lua)
-- [**trim_whitespace**](https://github.com/stevearc/conform.nvim/blob/master/lua/conform/formatters/trim_whitespace.lua)
 - [**typos**](https://github.com/crate-ci/typos)
 
 ---
