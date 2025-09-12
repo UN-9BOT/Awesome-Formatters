@@ -226,7 +226,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 ### Rust
 
-- [**dioxus**](https://github.com/dioxuslabs/dioxus)
+- [**dioxus**](https://github.com/DioxusLabs/dioxus/tree/main/packages/autofmt)
 - [**leptosfmt**](https://github.com/bram209/leptosfmt)
 - [**rustfmt**](https://github.com/rust-lang/rustfmt)
 - [**yew-fmt**](https://github.com/schvv31n/yew-fmt)
