@@ -237,13 +237,13 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 - [**gofumpt**](https://github.com/mvdan/gofumpt)
 - [**goimports**](https://pkg.go.dev/golang.org/x/tools/cmd/goimports)
 - [**goimports-reviser**](https://github.com/incu6us/goimports-reviser)
-- [**golangci-lint**](https://golangci-lint.run/usage/configuration/#fmt)
+- [**swag**](https://github.com/swaggo/swag?tab=readme-ov-file#the-swag-formatter)
 - [**golines**](https://github.com/segmentio/golines)
 
 ### Bash
 
 - [**beautysh**](https://github.com/lovesegfault/beautysh)
-- [**shfmt**](https://github.com/mvdan/sh)
+- [**shfmt**](https://github.com/mvdan/sh?tab=readme-ov-file#shfmt)
 
 ### Jupyter
 
