@@ -40,6 +40,7 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
   - [Fennel](#fennel)
   - [Fish](#fish)
   - [Fortran](#fortran)
+  - [Futhark](#futhark)
   - [GDScript](#gdscript)
   - [Gleam](#gleam)
   - [Gluon](#gluon)
@@ -332,6 +333,10 @@ Contributions welcome! Check out the [contributing guide](CONTRIBUTING.md).
 
 - [**findent**](https://github.com/wvermin/findent)
 - [**fprettify**](https://github.com/fortran-lang/fprettify)
+
+### Futhark
+
+- [**futhark-fmt**](https://futhark.readthedocs.io/en/stable/man/futhark-fmt.html)
 
 ### GDScript
 
