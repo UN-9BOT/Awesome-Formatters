@@ -1,0 +1,2183 @@
+[
+  {
+    "name": "auto_optional",
+    "url": "https://auto-optional.daanluttik.nl/",
+    "status": null,
+    "error": "URLError(gaierror(-2, 'Name or service not known'))"
+  },
+  {
+    "name": "autoflake",
+    "url": "https://github.com/PyCQA/autoflake",
+    "status": 200,
+    "final_url": "https://github.com/PyCQA/autoflake",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "autopep8",
+    "url": "https://github.com/hhatto/autopep8",
+    "status": 200,
+    "final_url": "https://github.com/hhatto/autopep8",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Black",
+    "url": "https://github.com/psf/black",
+    "status": 200,
+    "final_url": "https://github.com/psf/black",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "blue",
+    "url": "https://github.com/grantjenks/blue",
+    "status": 200,
+    "final_url": "https://github.com/grantjenks/blue",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "darker",
+    "url": "https://github.com/akaihola/darker",
+    "status": 200,
+    "final_url": "https://github.com/akaihola/darker",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "docformatter",
+    "url": "https://github.com/PyCQA/docformatter",
+    "status": 200,
+    "final_url": "https://github.com/PyCQA/docformatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "isort",
+    "url": "https://github.com/PyCQA/isort",
+    "status": 200,
+    "final_url": "https://github.com/PyCQA/isort",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pycln",
+    "url": "https://github.com/hadialqattan/pycln",
+    "status": 200,
+    "final_url": "https://github.com/hadialqattan/pycln",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pyink",
+    "url": "https://github.com/google/pyink",
+    "status": 200,
+    "final_url": "https://github.com/google/pyink",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pyproject-fmt",
+    "url": "https://github.com/tox-dev/toml-fmt/tree/main/pyproject-fmt",
+    "status": 200,
+    "final_url": "https://github.com/tox-dev/toml-fmt/tree/main/pyproject-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pyupgrade",
+    "url": "https://github.com/asottile/pyupgrade",
+    "status": 200,
+    "final_url": "https://github.com/asottile/pyupgrade",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "reorder-python-imports",
+    "url": "https://github.com/asottile/reorder-python-imports",
+    "status": 200,
+    "final_url": "https://github.com/asottile/reorder-python-imports",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ruff formatter",
+    "url": "https://docs.astral.sh/ruff/formatter/",
+    "status": 200,
+    "final_url": "https://docs.astral.sh/ruff/formatter/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ruff_fix",
+    "url": "https://docs.astral.sh/ruff/linter/#fixes",
+    "status": 200,
+    "final_url": "https://docs.astral.sh/ruff/linter/#fixes",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ufmt",
+    "url": "https://github.com/omnilib/ufmt",
+    "status": 200,
+    "final_url": "https://github.com/omnilib/ufmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "usort",
+    "url": "https://github.com/facebook/usort",
+    "status": 200,
+    "final_url": "https://github.com/facebook/usort",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "YAPF",
+    "url": "https://github.com/google/yapf",
+    "status": 200,
+    "final_url": "https://github.com/google/yapf",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "lua-format",
+    "url": "https://github.com/Koihik/LuaFormatter",
+    "status": 200,
+    "final_url": "https://github.com/Koihik/LuaFormatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "StyLua",
+    "url": "https://github.com/JohnnyMorganz/StyLua",
+    "status": 200,
+    "final_url": "https://github.com/JohnnyMorganz/StyLua",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "clang-format",
+    "url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "status": 200,
+    "final_url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "indent",
+    "url": "https://www.gnu.org/software/indent/",
+    "status": 200,
+    "final_url": "https://www.gnu.org/software/indent/",
+    "content_type": "text/markdown"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "astyle",
+    "url": "https://astyle.sourceforge.net/astyle.html",
+    "status": 200,
+    "final_url": "https://astyle.sourceforge.net/astyle.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "clang-format",
+    "url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "status": 200,
+    "final_url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "scarb fmt",
+    "url": "https://docs.swmansion.com/scarb/docs/guides/formatting.html",
+    "status": 200,
+    "final_url": "https://docs.swmansion.com/scarb/docs/guides/formatting.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dioxus",
+    "url": "https://github.com/DioxusLabs/dioxus/tree/main/packages/autofmt",
+    "status": 200,
+    "final_url": "https://github.com/DioxusLabs/dioxus/tree/main/packages/autofmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "leptosfmt",
+    "url": "https://github.com/bram209/leptosfmt",
+    "status": 200,
+    "final_url": "https://github.com/bram209/leptosfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rustfmt",
+    "url": "https://github.com/rust-lang/rustfmt",
+    "status": 200,
+    "final_url": "https://github.com/rust-lang/rustfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "yew-fmt",
+    "url": "https://github.com/schvv31n/yew-fmt",
+    "status": 200,
+    "final_url": "https://github.com/its-the-shrimp/yew-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "crlfmt",
+    "url": "https://github.com/cockroachdb/crlfmt",
+    "status": 200,
+    "final_url": "https://github.com/cockroachdb/crlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gci",
+    "url": "https://github.com/daixiang0/gci",
+    "status": 200,
+    "final_url": "https://github.com/daixiang0/gci",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gofmt",
+    "url": "https://pkg.go.dev/cmd/gofmt",
+    "status": 200,
+    "final_url": "https://pkg.go.dev/cmd/gofmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gofumpt",
+    "url": "https://github.com/mvdan/gofumpt",
+    "status": 200,
+    "final_url": "https://github.com/mvdan/gofumpt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "goimports",
+    "url": "https://pkg.go.dev/golang.org/x/tools/cmd/goimports",
+    "status": 200,
+    "final_url": "https://pkg.go.dev/golang.org/x/tools/cmd/goimports",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "goimports-reviser",
+    "url": "https://github.com/incu6us/goimports-reviser",
+    "status": 200,
+    "final_url": "https://github.com/incu6us/goimports-reviser",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "swag",
+    "url": "https://github.com/swaggo/swag?tab=readme-ov-file#the-swag-formatter",
+    "status": 200,
+    "final_url": "https://github.com/swaggo/swag?tab=readme-ov-file#the-swag-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "golines",
+    "url": "https://github.com/segmentio/golines",
+    "status": 200,
+    "final_url": "https://github.com/segmentio/golines",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "beautysh",
+    "url": "https://github.com/lovesegfault/beautysh",
+    "status": 200,
+    "final_url": "https://github.com/lovesegfault/beautysh",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "shfmt",
+    "url": "https://github.com/mvdan/sh?tab=readme-ov-file#shfmt",
+    "status": 200,
+    "final_url": "https://github.com/mvdan/sh?tab=readme-ov-file#shfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint Jupyter",
+    "url": "https://dprint.dev/plugins/jupyter/",
+    "status": 200,
+    "final_url": "https://dprint.dev/plugins/jupyter/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "asmfmt",
+    "url": "https://github.com/klauspost/asmfmt",
+    "status": 200,
+    "final_url": "https://github.com/klauspost/asmfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "clang-format",
+    "url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "status": 200,
+    "final_url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "prettier-plugin-glsl",
+    "url": "https://github.com/NaridaL/glsl-language-toolkit/tree/main/packages/prettier-plugin-glsl",
+    "status": 200,
+    "final_url": "https://github.com/NaridaL/glsl-language-toolkit/tree/main/packages/prettier-plugin-glsl",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bsfmt",
+    "url": "https://github.com/rokucommunity/brighterscript-formatter",
+    "status": 200,
+    "final_url": "https://github.com/rokucommunity/brighterscript-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "caramel_fmt",
+    "url": "https://caramel.run/manual/reference/cli/fmt.html",
+    "status": 200,
+    "final_url": "https://caramel.run/manual/reference/cli/fmt.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cljfmt",
+    "url": "https://github.com/weavejester/cljfmt",
+    "status": 200,
+    "final_url": "https://github.com/weavejester/cljfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cljstyle",
+    "url": "https://github.com/greglook/cljstyle",
+    "status": 200,
+    "final_url": "https://github.com/greglook/cljstyle",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "joker",
+    "url": "https://github.com/candid82/joker",
+    "status": 200,
+    "final_url": "https://github.com/candid82/joker",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "standard-clj",
+    "url": "https://github.com/oakmac/standard-clojure-style-js",
+    "status": 200,
+    "final_url": "https://github.com/oakmac/standard-clojure-style-js",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "zprint",
+    "url": "https://github.com/kkinnear/zprint",
+    "status": 200,
+    "final_url": "https://github.com/kkinnear/zprint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "codeql",
+    "url": "https://docs.github.com/en/code-security/codeql-cli/codeql-cli-manual/query-format",
+    "status": 200,
+    "final_url": "https://docs.github.com/en/code-security/codeql-cli/codeql-cli-manual/query-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "crystal",
+    "url": "https://crystal-lang.org/",
+    "status": 200,
+    "final_url": "https://crystal-lang.org/",
+    "content_type": "text/html"
+  },
+  {
+    "name": "csharpier",
+    "url": "https://github.com/belav/csharpier",
+    "status": 200,
+    "final_url": "https://github.com/belav/csharpier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dotnet-format",
+    "url": "https://learn.microsoft.com/ru-ru/dotnet/core/tools/dotnet-format",
+    "status": 200,
+    "final_url": "https://learn.microsoft.com/ru-ru/dotnet/core/tools/dotnet-format",
+    "content_type": "text/html"
+  },
+  {
+    "name": "dart_format",
+    "url": "https://dart.dev/tools/dart-format",
+    "status": 200,
+    "final_url": "https://dart.dev/tools/dart-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dcm_fix",
+    "url": "https://dcm.dev/docs/cli/formatting/fix/",
+    "status": 200,
+    "final_url": "https://dcm.dev/docs/cli/formatting/fix/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dcm_format",
+    "url": "https://dcm.dev/docs/cli/formatting/format/",
+    "status": 200,
+    "final_url": "https://dcm.dev/docs/cli/formatting/format/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dfmt",
+    "url": "https://github.com/dlang-community/dfmt",
+    "status": 200,
+    "final_url": "https://github.com/dlang-community/dfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "d2",
+    "url": "https://github.com/terrastruct/d2",
+    "status": 200,
+    "final_url": "https://github.com/terrastruct/d2",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mix",
+    "url": "https://hexdocs.pm/mix/main/Mix.Tasks.Format.html",
+    "status": 200,
+    "final_url": "https://hexdocs.pm/mix/main/Mix.Tasks.Format.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "elm_format",
+    "url": "https://github.com/avh4/elm-format",
+    "status": 200,
+    "final_url": "https://github.com/avh4/elm-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "efmt",
+    "url": "https://github.com/sile/efmt",
+    "status": 200,
+    "final_url": "https://github.com/sile/efmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "erlfmt",
+    "url": "https://github.com/WhatsApp/erlfmt",
+    "status": 200,
+    "final_url": "https://github.com/WhatsApp/erlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fantomas",
+    "url": "https://github.com/fsprojects/fantomas",
+    "status": 200,
+    "final_url": "https://github.com/fsprojects/fantomas",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fnlfmt",
+    "url": "https://git.sr.ht/~technomancy/fnlfmt",
+    "status": 200,
+    "final_url": "https://git.sr.ht/~technomancy/fnlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fish_indent",
+    "url": "https://fishshell.com/docs/current/cmds/fish_indent.html",
+    "status": 200,
+    "final_url": "https://fishshell.com/docs/current/cmds/fish_indent.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "findent",
+    "url": "https://github.com/wvermin/findent",
+    "status": 200,
+    "final_url": "https://github.com/wvermin/findent",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fprettify",
+    "url": "https://github.com/fortran-lang/fprettify",
+    "status": 200,
+    "final_url": "https://github.com/fortran-lang/fprettify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "futhark-fmt",
+    "url": "https://futhark.readthedocs.io/en/stable/man/futhark-fmt.html",
+    "status": 200,
+    "final_url": "https://futhark.readthedocs.io/en/stable/man/futhark-fmt.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gdformat",
+    "url": "https://github.com/Scony/godot-gdscript-toolkit",
+    "status": 200,
+    "final_url": "https://github.com/Scony/godot-gdscript-toolkit",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gleam",
+    "url": "https://github.com/gleam-lang/gleam",
+    "status": 200,
+    "final_url": "https://github.com/gleam-lang/gleam",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gluon_fmt",
+    "url": "https://github.com/gluon-lang/gluon",
+    "status": 200,
+    "final_url": "https://github.com/gluon-lang/gluon",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "grain_format",
+    "url": "https://grain-lang.org/docs/tooling/grain_cli#grain-format",
+    "status": 200,
+    "final_url": "https://grain-lang.org/docs/tooling/grain_cli#grain-format",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "npm-groovy-lint",
+    "url": "https://github.com/nvuillam/npm-groovy-lint",
+    "status": 200,
+    "final_url": "https://github.com/nvuillam/npm-groovy-lint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "brittany",
+    "url": "https://github.com/lspitzner/brittany/blob/master/README.md",
+    "status": 200,
+    "final_url": "https://github.com/lspitzner/brittany/blob/master/README.md",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fourmolu",
+    "url": "https://hackage.haskell.org/package/fourmolu",
+    "status": 200,
+    "final_url": "https://hackage.haskell.org/package/fourmolu",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "hindent",
+    "url": "https://github.com/mihaimaruseac/hindent",
+    "status": 200,
+    "final_url": "https://github.com/mihaimaruseac/hindent",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ormolu",
+    "url": "https://hackage.haskell.org/package/ormolu",
+    "status": 200,
+    "final_url": "https://hackage.haskell.org/package/ormolu",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "stylish-haskell",
+    "url": "https://github.com/haskell/stylish-haskell",
+    "status": 200,
+    "final_url": "https://github.com/haskell/stylish-haskell",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "haxe-formatter",
+    "url": "https://github.com/HaxeCheckstyle/haxe-formatter",
+    "status": 200,
+    "final_url": "https://github.com/HaxeCheckstyle/haxe-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "matlab-formatter-vscode",
+    "url": "https://github.com/affenwiesel/matlab-formatter-vscode",
+    "status": 200,
+    "final_url": "https://github.com/affenwiesel/matlab-formatter-vscode",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "imba_fmt",
+    "url": "https://imba.io/",
+    "status": 404,
+    "final_url": "https://imba.io/",
+    "content_type": "text/plain; charset=utf-8"
+  },
+  {
+    "name": "inko",
+    "url": "https://inko-lang.org/",
+    "status": 200,
+    "final_url": "https://inko-lang.org/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "janet-format",
+    "url": "https://github.com/janet-lang/spork",
+    "status": 200,
+    "final_url": "https://github.com/janet-lang/spork",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "google-java-format",
+    "url": "https://github.com/google/google-java-format",
+    "status": 200,
+    "final_url": "https://github.com/google/google-java-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "runic",
+    "url": "https://github.com/fredrikekre/Runic.jl",
+    "status": 200,
+    "final_url": "https://github.com/fredrikekre/Runic.jl",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ktfmt",
+    "url": "https://github.com/facebook/ktfmt",
+    "status": 200,
+    "final_url": "https://github.com/facebook/ktfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ktlint",
+    "url": "https://ktlint.github.io/",
+    "status": 200,
+    "final_url": "https://ktlint.github.io/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "liquidsoap-prettier",
+    "url": "https://github.com/savonet/liquidsoap-prettier",
+    "status": 200,
+    "final_url": "https://github.com/savonet/liquidsoap-prettier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mojo_format",
+    "url": "https://docs.modular.com/mojo/cli/format",
+    "status": 200,
+    "final_url": "https://docs.modular.com/mojo/cli/format/",
+    "content_type": "text/html"
+  },
+  {
+    "name": "nimpretty",
+    "url": "https://nim-lang.github.io/Nim/tools.html",
+    "status": 200,
+    "final_url": "https://nim-lang.github.io/Nim/tools.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nph",
+    "url": "https://github.com/arnetheduck/nph",
+    "status": 200,
+    "final_url": "https://github.com/arnetheduck/nph",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nickel",
+    "url": "https://nickel-lang.org/",
+    "status": 200,
+    "final_url": "https://nickel-lang.org/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "alejandra",
+    "url": "https://kamadorueda.com/alejandra/",
+    "status": 200,
+    "final_url": "https://kamadorueda.com/alejandra/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nixfmt",
+    "url": "https://github.com/NixOS/nixfmt",
+    "status": 200,
+    "final_url": "https://github.com/NixOS/nixfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nixpkgs_fmt",
+    "url": "https://github.com/nix-community/nixpkgs-fmt",
+    "status": 200,
+    "final_url": "https://github.com/nix-community/nixpkgs-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nufmt",
+    "url": "https://github.com/nushell/nufmt",
+    "status": 200,
+    "final_url": "https://github.com/nushell/nufmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ocamlformat",
+    "url": "https://github.com/ocaml-ppx/ocamlformat",
+    "status": 200,
+    "final_url": "https://github.com/ocaml-ppx/ocamlformat",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ocp-indent",
+    "url": "https://github.com/OCamlPro/ocp-indent",
+    "status": 200,
+    "final_url": "https://github.com/OCamlPro/ocp-indent",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "odinfmt",
+    "url": "https://github.com/DanielGavin/ols",
+    "status": 200,
+    "final_url": "https://github.com/DanielGavin/ols",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "astyle",
+    "url": "https://astyle.sourceforge.net/astyle.html",
+    "status": 200,
+    "final_url": "https://astyle.sourceforge.net/astyle.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "clang-format",
+    "url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "status": 200,
+    "final_url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "astyle",
+    "url": "https://astyle.sourceforge.net/astyle.html",
+    "status": 200,
+    "final_url": "https://astyle.sourceforge.net/astyle.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "clang-format",
+    "url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "status": 200,
+    "final_url": "https://clang.llvm.org/docs/ClangFormat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "openscad-format",
+    "url": "https://github.com/Maxattax97/openscad-format",
+    "status": 200,
+    "final_url": "https://github.com/Maxattax97/openscad-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ptop",
+    "url": "https://www.freepascal.org/docs-html/user/userse44.html",
+    "status": 200,
+    "final_url": "https://www.freepascal.org/docs-html/user/userse44.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "perlimports",
+    "url": "https://github.com/perl-ide/App-perlimports",
+    "status": 200,
+    "final_url": "https://github.com/perl-ide/App-perlimports",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "perltidy",
+    "url": "https://github.com/perltidy/perltidy",
+    "status": 200,
+    "final_url": "https://github.com/perltidy/perltidy",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "easy-coding-standard",
+    "url": "https://github.com/easy-coding-standard/easy-coding-standard",
+    "status": 200,
+    "final_url": "https://github.com/easy-coding-standard/easy-coding-standard",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mago_format",
+    "url": "https://github.com/carthage-software/mago",
+    "status": 200,
+    "final_url": "https://github.com/carthage-software/mago",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mago_lint",
+    "url": "https://github.com/carthage-software/mago",
+    "status": 200,
+    "final_url": "https://github.com/carthage-software/mago",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "php_cs_fixer",
+    "url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer",
+    "status": 200,
+    "final_url": "https://github.com/PHP-CS-Fixer/PHP-CS-Fixer",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "phpcbf",
+    "url": "https://phpqa.io/projects/phpcbf.html",
+    "status": 200,
+    "final_url": "https://phpqa.io/projects/phpcbf.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "phpinsights",
+    "url": "https://github.com/nunomaduro/phpinsights",
+    "status": 200,
+    "final_url": "https://github.com/nunomaduro/phpinsights",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pint",
+    "url": "https://github.com/laravel/pint",
+    "status": 200,
+    "final_url": "https://github.com/laravel/pint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pretty-php",
+    "url": "https://github.com/lkrms/pretty-php",
+    "status": 200,
+    "final_url": "https://github.com/lkrms/pretty-php",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tlint",
+    "url": "https://github.com/tighten/tlint",
+    "status": 200,
+    "final_url": "https://github.com/tighten/tlint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prolog",
+    "url": "https://github.com/jamesnvc/lsp_server",
+    "status": 200,
+    "final_url": "https://github.com/jamesnvc/lsp_server",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "purs-tidy",
+    "url": "https://github.com/natefaubion/purescript-tidy",
+    "status": 200,
+    "final_url": "https://github.com/natefaubion/purescript-tidy",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "PowerShell-Beautifier",
+    "url": "https://github.com/DTW-DanWard/PowerShell-Beautifier",
+    "status": 200,
+    "final_url": "https://github.com/DTW-DanWard/PowerShell-Beautifier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "PSScriptAnalyzer",
+    "url": "https://github.com/PowerShell/PSScriptAnalyzer",
+    "status": 200,
+    "final_url": "https://github.com/PowerShell/PSScriptAnalyzer",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "refmt",
+    "url": "https://reasonml.github.io/docs/en/refmt",
+    "status": 200,
+    "final_url": "https://reasonml.github.io/docs/en/refmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "air",
+    "url": "https://github.com/posit-dev/air",
+    "status": 200,
+    "final_url": "https://github.com/posit-dev/air",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "styler",
+    "url": "https://github.com/devOpifex/r.nvim",
+    "status": 200,
+    "final_url": "https://github.com/devOpifex/r.nvim",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "raco fmt",
+    "url": "https://docs.racket-lang.org/fmt/",
+    "status": 200,
+    "final_url": "https://docs.racket-lang.org/fmt/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rescript format",
+    "url": "https://rescript-lang.org/",
+    "status": 200,
+    "final_url": "https://rescript-lang.org/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "roc",
+    "url": "https://github.com/roc-lang/roc",
+    "status": 200,
+    "final_url": "https://github.com/roc-lang/roc",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettier-plugin-ruby",
+    "url": "https://github.com/prettier/plugin-ruby",
+    "status": 200,
+    "final_url": "https://github.com/prettier/plugin-ruby",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rubocop",
+    "url": "https://github.com/rubocop/rubocop",
+    "status": 200,
+    "final_url": "https://github.com/rubocop/rubocop",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rubyfmt",
+    "url": "https://github.com/fables-tales/rubyfmt",
+    "status": 200,
+    "final_url": "https://github.com/fables-tales/rubyfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rufo",
+    "url": "https://github.com/ruby-formatter/rufo",
+    "status": 200,
+    "final_url": "https://github.com/ruby-formatter/rufo",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "standardrb",
+    "url": "https://github.com/standardrb/standard",
+    "status": 200,
+    "final_url": "https://github.com/standardrb/standard",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "syntax_tree",
+    "url": "https://github.com/ruby-syntax-tree/syntax_tree",
+    "status": 200,
+    "final_url": "https://github.com/ruby-syntax-tree/syntax_tree",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "scalafmt",
+    "url": "https://github.com/scalameta/scalafmt",
+    "status": 200,
+    "final_url": "https://github.com/scalameta/scalafmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "forge_fmt",
+    "url": "https://github.com/foundry-rs/foundry",
+    "status": 200,
+    "final_url": "https://github.com/foundry-rs/foundry",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pg_format",
+    "url": "https://github.com/darold/pgFormatter",
+    "status": 200,
+    "final_url": "https://github.com/darold/pgFormatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "sleek",
+    "url": "https://github.com/nrempel/sleek",
+    "status": 200,
+    "final_url": "https://github.com/nrempel/sleek",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "sql_formatter",
+    "url": "https://github.com/sql-formatter-org/sql-formatter",
+    "status": 200,
+    "final_url": "https://github.com/sql-formatter-org/sql-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "sqlfluff",
+    "url": "https://github.com/sqlfluff/sqlfluff",
+    "status": 200,
+    "final_url": "https://github.com/sqlfluff/sqlfluff",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "sqlfmt",
+    "url": "https://docs.sqlfmt.com",
+    "status": 200,
+    "final_url": "https://sqlfmt.com/docs/intro",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "sqruff",
+    "url": "https://github.com/quarylabs/sqruff",
+    "status": 200,
+    "final_url": "https://github.com/quarylabs/sqruff",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "smlfmt",
+    "url": "https://github.com/shwestrick/smlfmt",
+    "status": 200,
+    "final_url": "https://github.com/shwestrick/smlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "swift",
+    "url": "https://github.com/swiftlang/swift-format",
+    "status": 200,
+    "final_url": "https://github.com/swiftlang/swift-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "swift_format",
+    "url": "https://github.com/swiftlang/swift-format",
+    "status": 200,
+    "final_url": "https://github.com/swiftlang/swift-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "swiftformat",
+    "url": "https://github.com/nicklockwood/SwiftFormat",
+    "status": 200,
+    "final_url": "https://github.com/nicklockwood/SwiftFormat",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "swiftlint",
+    "url": "https://github.com/realm/SwiftLint",
+    "status": 200,
+    "final_url": "https://github.com/realm/SwiftLint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tlafmt",
+    "url": "https://github.com/domodwyer/tlafmt",
+    "status": 200,
+    "final_url": "https://github.com/domodwyer/tlafmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tclfmt",
+    "url": "https://wiki.tcl-lang.org/page/format",
+    "status": 200,
+    "final_url": "https://wiki.tcl-lang.org/page/format",
+    "content_type": "text/html"
+  },
+  {
+    "name": "typespec",
+    "url": "https://github.com/microsoft/typespec",
+    "status": 200,
+    "final_url": "https://github.com/microsoft/typespec",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettypst",
+    "url": "https://github.com/antonWetzel/prettypst",
+    "status": 200,
+    "final_url": "https://github.com/antonWetzel/prettypst",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "typstfmt",
+    "url": "https://github.com/astrale-sharp/typstfmt",
+    "status": 200,
+    "final_url": "https://github.com/astrale-sharp/typstfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "typstyle",
+    "url": "https://github.com/Enter-tainer/typstyle",
+    "status": 200,
+    "final_url": "https://github.com/typstyle-rs/typstyle",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "v",
+    "url": "https://docs.vlang.io/tools.html#v-fmt",
+    "status": 200,
+    "final_url": "https://docs.vlang.io/tools.html#v-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "uncrustify",
+    "url": "https://github.com/uncrustify/uncrustify",
+    "status": 200,
+    "final_url": "https://github.com/uncrustify/uncrustify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "vsg",
+    "url": "https://github.com/jeremiah-c-leary/vhdl-style-guide",
+    "status": 200,
+    "final_url": "https://github.com/jeremiah-c-leary/vhdl-style-guide",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "verible",
+    "url": "https://github.com/chipsalliance/verible/blob/master/verilog/tools/formatter/README.md",
+    "status": 404,
+    "final_url": "https://github.com/chipsalliance/verible/blob/master/verilog/tools/formatter/README.md",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "zigfmt",
+    "url": "https://fig.io/manual/zig/fmt",
+    "status": 200,
+    "final_url": "https://fig.io/manual/zig/fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "zigformat",
+    "url": "https://github.com/Himujjal/zigformat",
+    "status": 200,
+    "final_url": "https://github.com/Himujjal/zigformat",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "shfmt",
+    "url": "https://github.com/mvdan/sh",
+    "status": 200,
+    "final_url": "https://github.com/mvdan/sh",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gnatformat",
+    "url": "[https://github.com/steve-cs/afmt](https://github.com/AdaCore/gnatformat",
+    "status": null,
+    "error": "URLError('unknown url type: [https')"
+  },
+  {
+    "name": "prettier-plugin-apex",
+    "url": "https://github.com/dangmai/prettier-plugin-apex",
+    "status": 200,
+    "final_url": "https://github.com/dangmai/prettier-plugin-apex",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "hoon-format",
+    "url": "[https://github.com/fuuth/hoonfmt](https://github.com/tloncorp/hoon-format",
+    "status": null,
+    "error": "URLError('unknown url type: [https')"
+  },
+  {
+    "name": "IdrisFMT",
+    "url": "https://github.com/hejfelix/IdrisFMT",
+    "status": 200,
+    "final_url": "https://github.com/hejfelix/IdrisFMT",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettier-plugin-motoko",
+    "url": "https://github.com/dfinity/prettier-plugin-motoko",
+    "status": 200,
+    "final_url": "https://github.com/dfinity/prettier-plugin-motoko",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "vscode-motoko",
+    "url": "https://github.com/dfinity/vscode-motoko",
+    "status": 200,
+    "final_url": "https://github.com/dfinity/vscode-motoko",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "scmfmt",
+    "url": "https://github.com/paines/scmfmt",
+    "status": 200,
+    "final_url": "https://github.com/paines/scmfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "schemat",
+    "url": "https://github.com/raviqqe/schemat",
+    "status": 200,
+    "final_url": "https://github.com/raviqqe/schemat",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "codeformatter",
+    "url": "https://github.com/WolframResearch/codeformatter",
+    "status": 200,
+    "final_url": "https://github.com/WolframResearch/codeformatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "scalafmt",
+    "url": "https://github.com/scalameta/scalafmt",
+    "status": 200,
+    "final_url": "https://github.com/scalameta/scalafmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "caddy fmt",
+    "url": "https://caddyserver.com/docs/command-line#caddy-fmt",
+    "status": 200,
+    "final_url": "https://caddyserver.com/docs/command-line#caddy-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "kdl-fmt",
+    "url": "https://github.com/hougesen/kdlfmt",
+    "status": 200,
+    "final_url": "https://github.com/hougesen/kdlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "Pretty YAML",
+    "url": "https://dprint.dev/plugins/yaml/",
+    "status": 404,
+    "final_url": "https://dprint.dev/plugins/yaml/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "yamlfix",
+    "url": "https://github.com/lyz-code/yamlfix",
+    "status": 200,
+    "final_url": "https://github.com/lyz-code/yamlfix",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "yamlfmt",
+    "url": "https://github.com/google/yamlfmt",
+    "status": 200,
+    "final_url": "https://github.com/google/yamlfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "yq",
+    "url": "https://github.com/mikefarah/yq",
+    "status": 200,
+    "final_url": "https://github.com/mikefarah/yq",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint TOML",
+    "url": "https://dprint.dev/plugins/toml/",
+    "status": 200,
+    "final_url": "https://dprint.dev/plugins/toml/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "taplo",
+    "url": "https://github.com/tamasfe/taplo",
+    "status": 200,
+    "final_url": "https://github.com/tamasfe/taplo",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tombi",
+    "url": "https://github.com/tombi-toml/tombi",
+    "status": 200,
+    "final_url": "https://github.com/tombi-toml/tombi",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dockerfmt",
+    "url": "https://github.com/reteps/dockerfmt",
+    "status": 200,
+    "final_url": "https://github.com/reteps/dockerfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint Dockerfile",
+    "url": "https://dprint.dev/plugins/dockerfile/",
+    "status": 200,
+    "final_url": "https://dprint.dev/plugins/dockerfile/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "hclfmt",
+    "url": "https://github.com/fatih/hclfmt",
+    "status": 200,
+    "final_url": "https://github.com/fatih/hclfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "terragrunt_hclfmt",
+    "url": "https://terragrunt.gruntwork.io/docs/reference/cli-options/#hclfmt",
+    "status": 200,
+    "final_url": "https://terragrunt.gruntwork.io/docs/reference/cli/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "terraform fmt",
+    "url": "https://developer.hashicorp.com/terraform/cli/commands/fmt",
+    "status": 429,
+    "final_url": "https://developer.hashicorp.com/terraform/cli/commands/fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettier-plugin-ini",
+    "url": "https://github.com/kddnewton/prettier-plugin-ini",
+    "status": 200,
+    "final_url": "https://github.com/kddnewton/prettier-plugin-ini",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bpfmt",
+    "url": "https://source.android.com/docs/setup/reference/androidbp",
+    "status": 200,
+    "final_url": "https://source.android.com/docs/setup/reference/androidbp",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ansible-lint",
+    "url": "https://github.com/ansible/ansible-lint",
+    "status": 200,
+    "final_url": "https://github.com/ansible/ansible-lint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "buildifier",
+    "url": "https://github.com/bazelbuild/buildtools/tree/master/buildifier",
+    "status": 200,
+    "final_url": "https://github.com/bazelbuild/buildtools/tree/main/buildifier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bean-format",
+    "url": "https://beancount.github.io/docs/running_beancount_and_generating_reports.html#bean-format",
+    "status": 200,
+    "final_url": "https://beancount.github.io/docs/running_beancount_and_generating_reports.html#bean-format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bicep",
+    "url": "https://github.com/Azure/bicep",
+    "status": 200,
+    "final_url": "https://github.com/Azure/bicep",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cabal_fmt",
+    "url": "https://hackage.haskell.org/package/cabal-fmt",
+    "status": 200,
+    "final_url": "https://hackage.haskell.org/package/cabal-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cedar",
+    "url": "https://github.com/cedar-policy/cedar",
+    "status": 200,
+    "final_url": "https://github.com/cedar-policy/cedar",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cmake_format",
+    "url": "https://github.com/cheshirekow/cmake_format",
+    "status": 200,
+    "final_url": "https://github.com/cheshirekow/cmake_format",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gersemi",
+    "url": "https://github.com/BlankSpruce/gersemi",
+    "status": 200,
+    "final_url": "https://github.com/BlankSpruce/gersemi",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "cue_fmt",
+    "url": "https://cuelang.org",
+    "status": 200,
+    "final_url": "https://cuelang.org",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "dhall format",
+    "url": "https://dhall-lang.org",
+    "status": 200,
+    "final_url": "https://dhall-lang.org",
+    "content_type": "text/html"
+  },
+  {
+    "name": "format-dune-file",
+    "url": "https://github.com/ocaml/dune",
+    "status": 200,
+    "final_url": "https://github.com/ocaml/dune",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gn",
+    "url": "https://gn.googlesource.com/gn/",
+    "status": 200,
+    "final_url": "https://gn.googlesource.com/gn/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ghokin",
+    "url": "https://github.com/antham/ghokin",
+    "status": 200,
+    "final_url": "https://github.com/antham/ghokin",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "reformat-gherkin",
+    "url": "https://github.com/ducminh-phan/reformat-gherkin",
+    "status": 200,
+    "final_url": "https://github.com/ducminh-phan/reformat-gherkin",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "spotless_gradle",
+    "url": "https://github.com/diffplug/spotless",
+    "status": 200,
+    "final_url": "https://github.com/diffplug/spotless",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "hledger-fmt",
+    "url": "https://github.com/mondeja/hledger-fmt",
+    "status": 200,
+    "final_url": "https://github.com/mondeja/hledger-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "hurlfmt",
+    "url": "https://hurl.dev/",
+    "status": 200,
+    "final_url": "https://hurl.dev/",
+    "content_type": "text/html"
+  },
+  {
+    "name": "just",
+    "url": "https://github.com/casey/just",
+    "status": 200,
+    "final_url": "https://github.com/casey/just",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "jsonnetfmt",
+    "url": "https://github.com/google/go-jsonnet/tree/master/cmd/jsonnetfmt",
+    "status": 200,
+    "final_url": "https://github.com/google/go-jsonnet/tree/master/cmd/jsonnetfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "kcl",
+    "url": "https://www.kcl-lang.io/docs/tools/cli/kcl/fmt",
+    "status": 200,
+    "final_url": "https://www.kcl-lang.io/docs/tools/cli/kcl/fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bake",
+    "url": "https://github.com/EbodShojaei/bake",
+    "status": 200,
+    "final_url": "https://github.com/EbodShojaei/bake",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "spotless_maven",
+    "url": "https://github.com/diffplug/spotless",
+    "status": 200,
+    "final_url": "https://github.com/diffplug/spotless",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nginxfmt",
+    "url": "https://github.com/slomkowski/nginx-config-formatter",
+    "status": 200,
+    "final_url": "https://github.com/slomkowski/nginx-config-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "nomad_fmt",
+    "url": "https://developer.hashicorp.com/nomad/docs/commands/fmt",
+    "status": 429,
+    "final_url": "https://developer.hashicorp.com/nomad/docs/commands/fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tofu_fmt",
+    "url": "https://opentofu.org/docs/cli/commands/fmt/",
+    "status": 200,
+    "final_url": "https://opentofu.org/docs/cli/commands/fmt/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "packer_fmt",
+    "url": "https://developer.hashicorp.com/packer/docs/commands/fmt",
+    "status": 429,
+    "final_url": "https://developer.hashicorp.com/packer/docs/commands/fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "buf",
+    "url": "https://buf.build/docs/reference/cli/buf/format",
+    "status": 200,
+    "final_url": "https://buf.build/docs/reference/cli/buf/format/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "puppet-lint",
+    "url": "https://github.com/puppetlabs/puppet-lint",
+    "status": 200,
+    "final_url": "https://github.com/puppetlabs/puppet-lint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "opa_fmt",
+    "url": "https://www.openpolicyagent.org/docs/latest/cli/#opa-fmt",
+    "status": 200,
+    "final_url": "https://www.openpolicyagent.org/docs/cli",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "ronfmt",
+    "url": "https://github.com/barafael/ronfmt",
+    "status": 200,
+    "final_url": "https://github.com/barafael/ronfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "snakefmt",
+    "url": "https://github.com/snakemake/snakefmt",
+    "status": 200,
+    "final_url": "https://github.com/snakemake/snakefmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "format-queries",
+    "url": "https://github.com/nvim-treesitter/nvim-treesitter/blob/main/CONTRIBUTING.md#formatting",
+    "status": 200,
+    "final_url": "https://github.com/nvim-treesitter/nvim-treesitter/blob/main/CONTRIBUTING.md#formatting",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "ziggy fmt",
+    "url": "https://ziggy-lang.io/documentation/ziggy-fmt/",
+    "status": 200,
+    "final_url": "https://ziggy-lang.io/documentation/ziggy-fmt/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "commitmsgfmt",
+    "url": "https://gitlab.com/mkjeldsen/commitmsgfmt",
+    "status": 200,
+    "final_url": "https://gitlab.com/mkjeldsen/commitmsgfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "EditorConfig",
+    "url": "https://editorconfig.org/",
+    "status": 200,
+    "final_url": "https://editorconfig.org/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier Astro",
+    "url": "https://github.com/withastro/prettier-plugin-astro/",
+    "status": 200,
+    "final_url": "https://github.com/withastro/prettier-plugin-astro/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "djlint",
+    "url": "https://github.com/Riverside-Healthcare/djLint",
+    "status": 200,
+    "final_url": "https://github.com/djlint/djLint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint",
+    "url": "https://dprint.dev/",
+    "status": 200,
+    "final_url": "https://dprint.dev/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "html_beautify",
+    "url": "https://github.com/beautifier/js-beautify",
+    "status": 200,
+    "final_url": "https://github.com/beautifier/js-beautify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "htmlbeautifier",
+    "url": "https://github.com/threedaymonk/htmlbeautifier",
+    "status": 200,
+    "final_url": "https://github.com/threedaymonk/htmlbeautifier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "markup_fmt",
+    "url": "https://github.com/dprint/markup_fmt",
+    "status": 404,
+    "final_url": "https://github.com/dprint/markup_fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "superhtml",
+    "url": "https://github.com/kristoff-it/superhtml",
+    "status": 200,
+    "final_url": "https://github.com/kristoff-it/superhtml",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "css_beautify",
+    "url": "https://github.com/beautifier/js-beautify",
+    "status": 200,
+    "final_url": "https://github.com/beautifier/js-beautify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "csscomb",
+    "url": "https://github.com/csscomb/csscomb.js",
+    "status": 200,
+    "final_url": "https://github.com/csscomb/csscomb.js",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint",
+    "url": "https://dprint.dev/",
+    "status": 200,
+    "final_url": "https://dprint.dev/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Malva",
+    "url": "https://github.com/dprint/malva",
+    "status": 404,
+    "final_url": "https://github.com/dprint/malva",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "prettier-plugin-tailwindcss",
+    "url": "https://github.com/tailwindlabs/prettier-plugin-tailwindcss",
+    "status": 200,
+    "final_url": "https://github.com/tailwindlabs/prettier-plugin-tailwindcss",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rustywind",
+    "url": "https://github.com/avencera/rustywind",
+    "status": 200,
+    "final_url": "https://github.com/avencera/rustywind",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "stylelint",
+    "url": "https://github.com/stylelint/stylelint",
+    "status": 200,
+    "final_url": "https://github.com/stylelint/stylelint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "csscomb",
+    "url": "https://github.com/csscomb/csscomb.js",
+    "status": 200,
+    "final_url": "https://github.com/csscomb/csscomb.js",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "prettierd",
+    "url": "https://github.com/fsouza/prettierd",
+    "status": 200,
+    "final_url": "https://github.com/fsouza/prettierd",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "stylelint",
+    "url": "https://github.com/stylelint/stylelint",
+    "status": 200,
+    "final_url": "https://github.com/stylelint/stylelint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "biome",
+    "url": "https://biomejs.dev/reference/cli/#biome-format",
+    "status": 200,
+    "final_url": "https://biomejs.dev/reference/cli/#biome-format",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "biome-organize-imports",
+    "url": "https://github.com/biomejs/biome",
+    "status": 200,
+    "final_url": "https://github.com/biomejs/biome",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "deno_fmt",
+    "url": "https://deno.land/manual/tools/formatter",
+    "status": 200,
+    "final_url": "https://deno.land/manual/tools/formatter",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "dprint",
+    "url": "https://dprint.dev/",
+    "status": 200,
+    "final_url": "https://dprint.dev/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "esformatter",
+    "url": "https://github.com/millermedeiros/esformatter",
+    "status": 200,
+    "final_url": "https://github.com/millermedeiros/esformatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "eslint_d",
+    "url": "https://github.com/mantoni/eslint_d.js/",
+    "status": 200,
+    "final_url": "https://github.com/mantoni/eslint_d.js/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "js_beautify",
+    "url": "https://github.com/beautifier/js-beautify",
+    "status": 200,
+    "final_url": "https://github.com/beautifier/js-beautify",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "prettierd",
+    "url": "https://github.com/fsouza/prettierd",
+    "status": 200,
+    "final_url": "https://github.com/fsouza/prettierd",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "semistandard",
+    "url": "https://github.com/standard/semistandard",
+    "status": 200,
+    "final_url": "https://github.com/standard/semistandard",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "standardjs",
+    "url": "https://standardjs.com",
+    "status": 200,
+    "final_url": "https://standardjs.com",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "biome",
+    "url": "https://biomejs.dev/reference/cli/#biome-format",
+    "status": 200,
+    "final_url": "https://biomejs.dev/reference/cli/#biome-format",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "deno_fmt",
+    "url": "https://deno.land/manual/tools/formatter",
+    "status": 200,
+    "final_url": "https://docs.deno.com/runtime/reference/cli/fmt/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "dprint-json",
+    "url": "https://dprint.dev/plugins/json/",
+    "status": 200,
+    "final_url": "https://dprint.dev/plugins/json/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "fixjson",
+    "url": "https://github.com/rhysd/fixjson",
+    "status": 200,
+    "final_url": "https://github.com/rhysd/fixjson",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "gojq",
+    "url": "https://github.com/itchyny/gojq",
+    "status": 200,
+    "final_url": "https://github.com/itchyny/gojq",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "jq",
+    "url": "https://jqlang.github.io/jq/",
+    "status": 200,
+    "final_url": "https://jqlang.org/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "yq",
+    "url": "https://github.com/mikefarah/yq",
+    "status": 200,
+    "final_url": "https://github.com/mikefarah/yq",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "csvformat",
+    "url": "https://csvkit.readthedocs.io/en/latest/scripts/csvformat.html",
+    "status": 200,
+    "final_url": "https://csvkit.readthedocs.io/en/latest/scripts/csvformat.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettydiff",
+    "url": "https://github.com/prettydiff/prettydiff",
+    "status": 200,
+    "final_url": "https://github.com/prettydiff/prettydiff",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "Pretty GraphQL",
+    "url": "https://github.com/dprint/pretty-graphql",
+    "status": 404,
+    "final_url": "https://github.com/dprint/pretty-graphql",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "cbfmt",
+    "url": "https://github.com/lukas-reineke/cbfmt",
+    "status": 200,
+    "final_url": "https://github.com/lukas-reineke/cbfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "deno_fmt",
+    "url": "https://deno.land/manual/tools/formatter",
+    "status": 200,
+    "final_url": "https://docs.deno.com/runtime/reference/cli/fmt/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "doctoc",
+    "url": "https://github.com/thlorenz/doctoc",
+    "status": 200,
+    "final_url": "https://github.com/thlorenz/doctoc",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "dprint Markdown",
+    "url": "https://dprint.dev/plugins/markdown/",
+    "status": 200,
+    "final_url": "https://dprint.dev/plugins/markdown/",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "markdown-toc",
+    "url": "https://github.com/jonschlinkert/markdown-toc",
+    "status": 200,
+    "final_url": "https://github.com/jonschlinkert/markdown-toc",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "markdownfmt",
+    "url": "https://github.com/shurcooL/markdownfmt",
+    "status": 200,
+    "final_url": "https://github.com/shurcooL/markdownfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "markdownlint",
+    "url": "https://github.com/DavidAnson/markdownlint",
+    "status": 200,
+    "final_url": "https://github.com/DavidAnson/markdownlint",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "markdownlint-cli2",
+    "url": "https://github.com/DavidAnson/markdownlint-cli2",
+    "status": 200,
+    "final_url": "https://github.com/DavidAnson/markdownlint-cli2",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mdformat",
+    "url": "https://github.com/executablebooks/mdformat",
+    "status": 200,
+    "final_url": "https://github.com/hukkin/mdformat",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mdsf",
+    "url": "https://github.com/hougesen/mdsf",
+    "status": 200,
+    "final_url": "https://github.com/hougesen/mdsf",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "mdslw",
+    "url": "https://github.com/razziel89/mdslw",
+    "status": 200,
+    "final_url": "https://github.com/razziel89/mdslw",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier Markdown",
+    "url": "https://prettier.io/docs/en/options.html#prose-wrap",
+    "status": 200,
+    "final_url": "https://prettier.io/docs/options.html",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "pymarkdownlnt",
+    "url": "https://github.com/jackdewinter/pymarkdown",
+    "status": 200,
+    "final_url": "https://github.com/jackdewinter/pymarkdown",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bibclean",
+    "url": "https://github.com/tobywf/bibclean",
+    "status": 200,
+    "final_url": "https://github.com/tobywf/bibclean",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "bibtex-tidy",
+    "url": "https://github.com/FlamingTempura/bibtex-tidy",
+    "status": 200,
+    "final_url": "https://github.com/FlamingTempura/bibtex-tidy",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "blade-formatter",
+    "url": "https://github.com/shufo/blade-formatter",
+    "status": 200,
+    "final_url": "https://github.com/shufo/blade-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "erb_format",
+    "url": "https://github.com/nebulab/erb-formatter",
+    "status": 200,
+    "final_url": "https://github.com/nebulab/erb-formatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "htmlbeautifier",
+    "url": "https://github.com/threedaymonk/htmlbeautifier",
+    "status": 200,
+    "final_url": "https://github.com/threedaymonk/htmlbeautifier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pug-beautifier",
+    "url": "https://github.com/vingorius/pug-beautifier",
+    "status": 200,
+    "final_url": "https://github.com/vingorius/pug-beautifier",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "kulala-fmt",
+    "url": "https://github.com/mistweaverco/kulala-fmt",
+    "status": 200,
+    "final_url": "https://github.com/mistweaverco/kulala-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier Prisma",
+    "url": "https://github.com/umidbekk/prettier-plugin-prisma",
+    "status": 200,
+    "final_url": "https://github.com/avocadowastaken/prettier-plugin-prisma",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "latexindent",
+    "url": "https://github.com/cmhughes/latexindent.pl",
+    "status": 200,
+    "final_url": "https://github.com/cmhughes/latexindent.pl",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "llf",
+    "url": "https://repo.or.cz/llf.git",
+    "status": 200,
+    "final_url": "https://repo.or.cz/llf.git",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tex-fmt",
+    "url": "https://github.com/WGUNDERWOOD/tex-fmt",
+    "status": 200,
+    "final_url": "https://github.com/WGUNDERWOOD/tex-fmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "python-ly",
+    "url": "https://github.com/frescobaldi/python-ly",
+    "status": 200,
+    "final_url": "https://github.com/frescobaldi/python-ly",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "qmlformat",
+    "url": "https://doc.qt.io/qt-6/qtqml-tooling-qmlformat.html",
+    "status": 200,
+    "final_url": "https://doc.qt.io/qt-6/qtqml-tooling-qmlformat.html",
+    "content_type": "text/html"
+  },
+  {
+    "name": "docstrfmt",
+    "url": "https://github.com/LilSpazJoekp/docstrfmt",
+    "status": 200,
+    "final_url": "https://github.com/LilSpazJoekp/docstrfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "rstfmt",
+    "url": "https://github.com/dzhu/rstfmt",
+    "status": 200,
+    "final_url": "https://github.com/dzhu/rstfmt",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "templ",
+    "url": "https://templ.guide/developer-tools/cli/#formatting-templ-files",
+    "status": 200,
+    "final_url": "https://templ.guide/developer-tools/cli/#formatting-templ-files",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettier-plugin-svelte",
+    "url": "https://github.com/UnwrittenFun/prettier-plugin-svelte",
+    "status": 200,
+    "final_url": "https://github.com/sveltejs/prettier-plugin-svelte",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "prettierd",
+    "url": "https://github.com/fsouza/prettierd",
+    "status": 200,
+    "final_url": "https://github.com/fsouza/prettierd",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "autocorrect",
+    "url": "https://github.com/huacnlee/autocorrect",
+    "status": 200,
+    "final_url": "https://github.com/huacnlee/autocorrect",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "pangu",
+    "url": "https://github.com/vinta/pangu.py",
+    "status": 200,
+    "final_url": "https://github.com/vinta/pangu.py",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "twig-cs-fixer",
+    "url": "https://github.com/VincentLanglet/Twig-CS-Fixer",
+    "status": 200,
+    "final_url": "https://github.com/VincentLanglet/Twig-CS-Fixer",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "Prettier",
+    "url": "https://prettier.io/",
+    "status": 200,
+    "final_url": "https://prettier.io/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "prettierd",
+    "url": "https://github.com/fsouza/prettierd",
+    "status": 200,
+    "final_url": "https://github.com/fsouza/prettierd",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "tidy-html5",
+    "url": "https://github.com/htacg/tidy-html5",
+    "status": 200,
+    "final_url": "https://github.com/htacg/tidy-html5",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "xmlformatter",
+    "url": "https://github.com/pamoller/xmlformatter",
+    "status": 503,
+    "final_url": "https://github.com/pamoller/xmlformatter",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "xmllint",
+    "url": "http://xmlsoft.org/xmllint.html",
+    "status": 200,
+    "final_url": "https://gnome.pages.gitlab.gnome.org/libxml2/xmllint.html",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "xmlstarlet",
+    "url": "http://xmlstar.sourceforge.net/",
+    "status": 200,
+    "final_url": "https://xmlstar.sourceforge.net/",
+    "content_type": "text/html; charset=UTF-8"
+  },
+  {
+    "name": "codespell",
+    "url": "https://github.com/codespell-project/codespell",
+    "status": 200,
+    "final_url": "https://github.com/codespell-project/codespell",
+    "content_type": "text/html; charset=utf-8"
+  },
+  {
+    "name": "typos",
+    "url": "https://github.com/crate-ci/typos",
+    "status": 200,
+    "final_url": "https://github.com/crate-ci/typos",
+    "content_type": "text/html; charset=utf-8"
+  }
+]
